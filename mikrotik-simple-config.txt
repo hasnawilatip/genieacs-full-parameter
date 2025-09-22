@@ -1,0 +1,59 @@
+=== KONFIGURASI SEDERHANA MIKROTIK (TANPA IPSEC) ===
+
+Karena L2TP bekerja tanpa IPSec, gunakan konfigurasi ini:
+
+SERVER DETAILS:
+- Server IP: 10.30.127.40
+- Username: wms
+- Password: indi
+- Port: 1701 (L2TP)
+
+KONFIGURASI MIKROTIK (L2TP ONLY - TANPA IPSEC):
+1. Hapus semua konfigurasi IPSec:
+   /ip ipsec policy remove [find]
+   /ip ipsec peer remove [find] 
+   /ip ipsec proposal remove [find]
+
+2. Buat L2TP Client tanpa IPSec:
+   /interface l2tp-client
+   add connect-to=10.30.127.40 disabled=no name=wms-vpn password=indi use-ipsec=no user=wms
+
+3. Enable interface:
+   /interface l2tp-client enable wms-vpn
+
+4. Monitor koneksi:
+   /interface l2tp-client monitor wms-vpn
+
+5. Routing (optional):
+   /ip route add distance=1 gateway=wms-vpn
+
+JIKA INGIN TETAP PAKAI IPSEC (KONFIGURASI SEDERHANA):
+1. IPSec Proposal sederhana:
+   /ip ipsec proposal
+   add auth-algorithms=sha1 enc-algorithms=3des name=simple-proposal pfs-group=none
+
+2. IPSec Peer sederhana:
+   /ip ipsec peer
+   add address=10.30.127.40 enc-algorithm=3des hash-algorithm=sha1 name=simple-peer secret="VPNPassword123!"
+
+3. L2TP dengan IPSec:
+   /interface l2tp-client
+   add connect-to=10.30.127.40 disabled=no ipsec-secret="VPNPassword123!" name=wms-ipsec password=indi use-ipsec=yes user=wms
+
+TROUBLESHOOTING:
+- Jika IPSec error, gunakan mode L2TP-only dulu
+- Pastikan port 1701 UDP tidak diblokir firewall
+- Cek: /log print where topics~"l2tp"
+
+KEUNGGULAN L2TP-ONLY:
+✓ Lebih sederhana dan stabil
+✓ Kompatibel dengan semua versi MikroTik
+✓ Troubleshooting lebih mudah
+✓ Performa lebih baik
+
+USERS YANG TERSEDIA:
+- wms / indi
+- admin / AdminPass123!
+- mikrotik / mikrotik123
+- user1 / UserPass123!
+- user2 / UserPass456!

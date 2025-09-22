@@ -1,0 +1,318 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/.npmrc
+5 silly config load:file:/usr/etc/npmrc
+6 verbose title npm install genieacs@1.2.13
+7 verbose argv "install" "--global" "genieacs@1.2.13"
+8 verbose logfile logs-max:10 dir:/root/.npm/_logs/2025-09-22T03_55_54_957Z-
+9 verbose logfile /root/.npm/_logs/2025-09-22T03_55_54_957Z-debug-0.log
+10 silly packumentCache heap:1056964608 maxSize:264241152 maxEntrySize:132120576
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest genieacs@1.2.13
+14 silly packumentCache full:https://registry.npmjs.org/genieacs cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/genieacs 1320ms (cache revalidated)
+16 silly packumentCache full:https://registry.npmjs.org/genieacs set size:69616 disposed:false
+17 silly placeDep ROOT genieacs@1.2.13 OK for:  want: 1.2.13
+18 silly fetch manifest @breejs/later@^4.2.0
+19 silly packumentCache full:https://registry.npmjs.org/@breejs%2flater cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@breejs%2flater 1106ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/@breejs%2flater set size:71562 disposed:false
+22 silly fetch manifest bson@^4.7.2
+23 silly packumentCache full:https://registry.npmjs.org/bson cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/bson 761ms (cache revalidated)
+25 silly packumentCache full:https://registry.npmjs.org/bson set size:547800 disposed:false
+26 silly fetch manifest espresso-iisojs@^1.0.8
+27 silly packumentCache full:https://registry.npmjs.org/espresso-iisojs cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/espresso-iisojs 1132ms (cache revalidated)
+29 silly packumentCache full:https://registry.npmjs.org/espresso-iisojs set size:20923 disposed:false
+30 silly fetch manifest iconv-lite@^0.6.3
+31 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/iconv-lite 109ms (cache revalidated)
+33 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:118890 disposed:false
+34 silly fetch manifest ipaddr.js@^2.2.0
+35 silly packumentCache full:https://registry.npmjs.org/ipaddr.js cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/ipaddr.js 70ms (cache revalidated)
+37 silly packumentCache full:https://registry.npmjs.org/ipaddr.js set size:65942 disposed:false
+38 silly fetch manifest jsonwebtoken@^9.0.2
+39 silly packumentCache full:https://registry.npmjs.org/jsonwebtoken cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/jsonwebtoken 96ms (cache revalidated)
+41 silly packumentCache full:https://registry.npmjs.org/jsonwebtoken set size:181305 disposed:false
+42 silly fetch manifest koa@^2.15.3
+43 silly packumentCache full:https://registry.npmjs.org/koa cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/koa 152ms (cache revalidated)
+45 silly packumentCache full:https://registry.npmjs.org/koa set size:904045 disposed:false
+46 silly fetch manifest koa-bodyparser@^4.3.0
+47 silly packumentCache full:https://registry.npmjs.org/koa-bodyparser cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/koa-bodyparser 271ms (cache revalidated)
+49 silly packumentCache full:https://registry.npmjs.org/koa-bodyparser set size:56035 disposed:false
+50 silly fetch manifest koa-compress@^5.1.0
+51 silly packumentCache full:https://registry.npmjs.org/koa-compress cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/koa-compress 656ms (cache revalidated)
+53 silly packumentCache full:https://registry.npmjs.org/koa-compress set size:49878 disposed:false
+54 silly fetch manifest koa-jwt@^4.0.3
+55 silly packumentCache full:https://registry.npmjs.org/koa-jwt cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/koa-jwt 662ms (cache revalidated)
+57 silly packumentCache full:https://registry.npmjs.org/koa-jwt set size:105964 disposed:false
+58 silly fetch manifest koa-router@^12.0.0
+59 silly packumentCache full:https://registry.npmjs.org/koa-router cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/koa-router 698ms (cache revalidated)
+61 silly packumentCache full:https://registry.npmjs.org/koa-router set size:181535 disposed:false
+62 silly fetch manifest koa-static@^5.0.0
+63 silly packumentCache full:https://registry.npmjs.org/koa-static cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/koa-static 661ms (cache revalidated)
+65 silly packumentCache full:https://registry.npmjs.org/koa-static set size:55032 disposed:false
+66 silly fetch manifest mongodb@^4.16.0
+67 silly packumentCache full:https://registry.npmjs.org/mongodb cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/mongodb 88ms (cache revalidated)
+69 silly packumentCache full:https://registry.npmjs.org/mongodb set size:3546738 disposed:false
+70 silly fetch manifest parsimmon@^1.18.1
+71 silly packumentCache full:https://registry.npmjs.org/parsimmon cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/parsimmon 60ms (cache revalidated)
+73 silly packumentCache full:https://registry.npmjs.org/parsimmon set size:121173 disposed:false
+74 silly fetch manifest seedrandom@^3.0.5
+75 silly packumentCache full:https://registry.npmjs.org/seedrandom cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/seedrandom 69ms (cache revalidated)
+77 silly packumentCache full:https://registry.npmjs.org/seedrandom set size:55202 disposed:false
+78 silly reify mark retired [
+78 silly reify   '/usr/lib/node_modules/genieacs',
+78 silly reify   '/usr/bin/genieacs-cwmp',
+78 silly reify   '/usr/bin/genieacs-fs',
+78 silly reify   '/usr/bin/genieacs-nbi',
+78 silly reify   '/usr/bin/genieacs-ui'
+78 silly reify ]
+79 silly reify moves {
+79 silly reify   '/usr/lib/node_modules/genieacs': '/usr/lib/node_modules/.genieacs-Te4wfX3V',
+79 silly reify   '/usr/bin/genieacs-cwmp': '/usr/bin/.genieacs-cwmp-hns44vU9',
+79 silly reify   '/usr/bin/genieacs-fs': '/usr/bin/.genieacs-fs-LIPtewq2',
+79 silly reify   '/usr/bin/genieacs-nbi': '/usr/bin/.genieacs-nbi-FJ7fLnSt',
+79 silly reify   '/usr/bin/genieacs-ui': '/usr/bin/.genieacs-ui-IcvC8CYi'
+79 silly reify }
+80 silly CHANGE node_modules/genieacs
+81 silly CHANGE node_modules/genieacs/node_modules/@types/whatwg-url
+82 silly CHANGE node_modules/genieacs/node_modules/@types/webidl-conversions
+83 silly CHANGE node_modules/genieacs/node_modules/@types/node
+84 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-utf8
+85 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-uri-escape
+86 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-stream
+87 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-retry
+88 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-middleware
+89 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-hex-encoding
+90 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-endpoints
+91 silly CHANGE node_modules/genieacs/node_modules/@smithy/types
+92 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-defaults-mode-node
+93 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-defaults-mode-browser
+94 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-config-provider
+95 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-buffer-from
+96 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-body-length-node
+97 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-body-length-browser
+98 silly CHANGE node_modules/genieacs/node_modules/@smithy/util-base64
+99 silly CHANGE node_modules/genieacs/node_modules/@smithy/smithy-client
+100 silly CHANGE node_modules/genieacs/node_modules/@smithy/url-parser
+101 silly CHANGE node_modules/genieacs/node_modules/@smithy/signature-v4
+102 silly CHANGE node_modules/genieacs/node_modules/@smithy/shared-ini-file-loader
+103 silly CHANGE node_modules/genieacs/node_modules/@smithy/service-error-classification
+104 silly CHANGE node_modules/genieacs/node_modules/@smithy/querystring-parser
+105 silly CHANGE node_modules/genieacs/node_modules/@smithy/querystring-builder
+106 silly CHANGE node_modules/genieacs/node_modules/@smithy/protocol-http
+107 silly CHANGE node_modules/genieacs/node_modules/@smithy/property-provider
+108 silly CHANGE node_modules/genieacs/node_modules/@smithy/node-http-handler
+109 silly CHANGE node_modules/genieacs/node_modules/@smithy/node-config-provider
+110 silly CHANGE node_modules/genieacs/node_modules/@smithy/middleware-stack
+111 silly CHANGE node_modules/genieacs/node_modules/@smithy/middleware-serde
+112 silly CHANGE node_modules/genieacs/node_modules/@smithy/invalid-dependency
+113 silly CHANGE node_modules/genieacs/node_modules/@smithy/middleware-retry
+114 silly CHANGE node_modules/genieacs/node_modules/@smithy/middleware-endpoint
+115 silly CHANGE node_modules/genieacs/node_modules/@smithy/credential-provider-imds
+116 silly CHANGE node_modules/genieacs/node_modules/@smithy/middleware-content-length
+117 silly CHANGE node_modules/genieacs/node_modules/@smithy/is-array-buffer
+118 silly CHANGE node_modules/genieacs/node_modules/@smithy/hash-node
+119 silly CHANGE node_modules/genieacs/node_modules/@smithy/eventstream-codec
+120 silly CHANGE node_modules/genieacs/node_modules/@smithy/fetch-http-handler
+121 silly CHANGE node_modules/genieacs/node_modules/@smithy/core
+122 silly CHANGE node_modules/genieacs/node_modules/@smithy/abort-controller
+123 silly CHANGE node_modules/genieacs/node_modules/@smithy/config-resolver
+124 silly CHANGE node_modules/genieacs/node_modules/@mongodb-js/saslprep
+125 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/util
+126 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/util/node_modules/tslib
+127 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/sha256-js
+128 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/sha256-js/node_modules/tslib
+129 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/supports-web-crypto
+130 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/supports-web-crypto/node_modules/tslib
+131 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/sha256-browser
+132 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/sha256-browser/node_modules/tslib
+133 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/ie11-detection
+134 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/ie11-detection/node_modules/tslib
+135 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/crc32
+136 silly CHANGE node_modules/genieacs/node_modules/@aws-crypto/crc32/node_modules/tslib
+137 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/util-utf8-browser
+138 silly CHANGE node_modules/genieacs/node_modules/@breejs/later
+139 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/util-user-agent-node
+140 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/util-user-agent-browser
+141 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/util-locate-window
+142 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/util-endpoints
+143 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/types
+144 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/token-providers
+145 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/region-config-resolver
+146 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/middleware-recursion-detection
+147 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/middleware-user-agent
+148 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/middleware-logger
+149 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/middleware-host-header
+150 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-providers
+151 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-web-identity
+152 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-sso
+153 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-process
+154 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-node
+155 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-env
+156 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/client-sso
+157 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/client-sso-oidc
+158 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-ini
+159 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-http
+160 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/core
+161 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/credential-provider-cognito-identity
+162 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/client-sts
+163 silly CHANGE node_modules/genieacs/node_modules/@aws-sdk/client-cognito-identity
+164 silly CHANGE node_modules/genieacs/node_modules/ylru
+165 silly CHANGE node_modules/genieacs/node_modules/socks
+166 silly CHANGE node_modules/genieacs/node_modules/yallist
+167 silly CHANGE node_modules/genieacs/node_modules/webidl-conversions
+168 silly CHANGE node_modules/genieacs/node_modules/whatwg-url
+169 silly CHANGE node_modules/genieacs/node_modules/vary
+170 silly CHANGE node_modules/genieacs/node_modules/uuid
+171 silly CHANGE node_modules/genieacs/node_modules/unpipe
+172 silly CHANGE node_modules/genieacs/node_modules/undici-types
+173 silly CHANGE node_modules/genieacs/node_modules/type-is
+174 silly CHANGE node_modules/genieacs/node_modules/tsscmp
+175 silly CHANGE node_modules/genieacs/node_modules/tslib
+176 silly CHANGE node_modules/genieacs/node_modules/tr46
+177 silly CHANGE node_modules/genieacs/node_modules/toidentifier
+178 silly CHANGE node_modules/genieacs/node_modules/strnum
+179 silly CHANGE node_modules/genieacs/node_modules/statuses
+180 silly CHANGE node_modules/genieacs/node_modules/sprintf-js
+181 silly CHANGE node_modules/genieacs/node_modules/sparse-bitfield
+182 silly CHANGE node_modules/genieacs/node_modules/smart-buffer
+183 silly CHANGE node_modules/genieacs/node_modules/side-channel
+184 silly CHANGE node_modules/genieacs/node_modules/set-function-length
+185 silly CHANGE node_modules/genieacs/node_modules/setprototypeof
+186 silly CHANGE node_modules/genieacs/node_modules/semver
+187 silly CHANGE node_modules/genieacs/node_modules/seedrandom
+188 silly CHANGE node_modules/genieacs/node_modules/safer-buffer
+189 silly CHANGE node_modules/genieacs/node_modules/safe-buffer
+190 silly CHANGE node_modules/genieacs/node_modules/resolve-path
+191 silly CHANGE node_modules/genieacs/node_modules/resolve-path/node_modules/setprototypeof
+192 silly CHANGE node_modules/genieacs/node_modules/resolve-path/node_modules/inherits
+193 silly CHANGE node_modules/genieacs/node_modules/resolve-path/node_modules/http-errors
+194 silly CHANGE node_modules/genieacs/node_modules/resolve-path/node_modules/depd
+195 silly CHANGE node_modules/genieacs/node_modules/parsimmon
+196 silly CHANGE node_modules/genieacs/node_modules/raw-body
+197 silly CHANGE node_modules/genieacs/node_modules/raw-body/node_modules/statuses
+198 silly CHANGE node_modules/genieacs/node_modules/raw-body/node_modules/iconv-lite
+199 silly CHANGE node_modules/genieacs/node_modules/raw-body/node_modules/http-errors
+200 silly CHANGE node_modules/genieacs/node_modules/qs
+201 silly CHANGE node_modules/genieacs/node_modules/punycode
+202 silly CHANGE node_modules/genieacs/node_modules/path-to-regexp
+203 silly CHANGE node_modules/genieacs/node_modules/path-is-absolute
+204 silly CHANGE node_modules/genieacs/node_modules/parseurl
+205 silly CHANGE node_modules/genieacs/node_modules/p-some
+206 silly CHANGE node_modules/genieacs/node_modules/p-cancelable
+207 silly CHANGE node_modules/genieacs/node_modules/p-any
+208 silly CHANGE node_modules/genieacs/node_modules/p-any/node_modules/type-fest
+209 silly CHANGE node_modules/genieacs/node_modules/only
+210 silly CHANGE node_modules/genieacs/node_modules/negotiator
+211 silly CHANGE node_modules/genieacs/node_modules/on-finished
+212 silly CHANGE node_modules/genieacs/node_modules/object-inspect
+213 silly CHANGE node_modules/genieacs/node_modules/ms
+214 silly CHANGE node_modules/genieacs/node_modules/methods
+215 silly CHANGE node_modules/genieacs/node_modules/memory-pager
+216 silly CHANGE node_modules/genieacs/node_modules/mongodb-connection-string-url
+217 silly CHANGE node_modules/genieacs/node_modules/mongodb
+218 silly CHANGE node_modules/genieacs/node_modules/media-typer
+219 silly CHANGE node_modules/genieacs/node_modules/mime-types
+220 silly CHANGE node_modules/genieacs/node_modules/mime-db
+221 silly CHANGE node_modules/genieacs/node_modules/lodash.once
+222 silly CHANGE node_modules/genieacs/node_modules/lodash.isstring
+223 silly CHANGE node_modules/genieacs/node_modules/lru-cache
+224 silly CHANGE node_modules/genieacs/node_modules/koa-send
+225 silly CHANGE node_modules/genieacs/node_modules/lodash.isnumber
+226 silly CHANGE node_modules/genieacs/node_modules/lodash.isplainobject
+227 silly CHANGE node_modules/genieacs/node_modules/lodash.isinteger
+228 silly CHANGE node_modules/genieacs/node_modules/lodash.isboolean
+229 silly CHANGE node_modules/genieacs/node_modules/lodash.includes
+230 silly CHANGE node_modules/genieacs/node_modules/koa-unless
+231 silly CHANGE node_modules/genieacs/node_modules/koa-router
+232 silly CHANGE node_modules/genieacs/node_modules/koa-router/node_modules/statuses
+233 silly CHANGE node_modules/genieacs/node_modules/koa-router/node_modules/http-errors
+234 silly CHANGE node_modules/genieacs/node_modules/is-generator-function
+235 silly CHANGE node_modules/genieacs/node_modules/koa-static
+236 silly CHANGE node_modules/genieacs/node_modules/koa-static/node_modules/debug
+237 silly CHANGE node_modules/genieacs/node_modules/koa-jwt
+238 silly CHANGE node_modules/genieacs/node_modules/koa-is-json
+239 silly CHANGE node_modules/genieacs/node_modules/koa-convert
+240 silly CHANGE node_modules/genieacs/node_modules/koa-compress
+241 silly CHANGE node_modules/genieacs/node_modules/koa-compose
+242 silly CHANGE node_modules/genieacs/node_modules/koa-bodyparser
+243 silly CHANGE node_modules/genieacs/node_modules/ipaddr.js
+244 silly CHANGE node_modules/genieacs/node_modules/koa
+245 silly CHANGE node_modules/genieacs/node_modules/keygrip
+246 silly CHANGE node_modules/genieacs/node_modules/jws
+247 silly CHANGE node_modules/genieacs/node_modules/jsonwebtoken
+248 silly CHANGE node_modules/genieacs/node_modules/jwa
+249 silly CHANGE node_modules/genieacs/node_modules/inflation
+250 silly CHANGE node_modules/genieacs/node_modules/jsbn
+251 silly CHANGE node_modules/genieacs/node_modules/ip-address
+252 silly CHANGE node_modules/genieacs/node_modules/hasown
+253 silly CHANGE node_modules/genieacs/node_modules/inherits
+254 silly CHANGE node_modules/genieacs/node_modules/iconv-lite
+255 silly CHANGE node_modules/genieacs/node_modules/indent-string
+256 silly CHANGE node_modules/genieacs/node_modules/has-proto
+257 silly CHANGE node_modules/genieacs/node_modules/ieee754
+258 silly CHANGE node_modules/genieacs/node_modules/http-errors
+259 silly CHANGE node_modules/genieacs/node_modules/http-errors/node_modules/depd
+260 silly CHANGE node_modules/genieacs/node_modules/fast-xml-parser
+261 silly CHANGE node_modules/genieacs/node_modules/http-assert
+262 silly CHANGE node_modules/genieacs/node_modules/has-property-descriptors
+263 silly CHANGE node_modules/genieacs/node_modules/gopd
+264 silly CHANGE node_modules/genieacs/node_modules/has-tostringtag
+265 silly CHANGE node_modules/genieacs/node_modules/has-symbols
+266 silly CHANGE node_modules/genieacs/node_modules/get-intrinsic
+267 silly CHANGE node_modules/genieacs/node_modules/espresso-iisojs
+268 silly CHANGE node_modules/genieacs/node_modules/es-define-property
+269 silly CHANGE node_modules/genieacs/node_modules/fresh
+270 silly CHANGE node_modules/genieacs/node_modules/function-bind
+271 silly CHANGE node_modules/genieacs/node_modules/escape-html
+272 silly CHANGE node_modules/genieacs/node_modules/es-errors
+273 silly CHANGE node_modules/genieacs/node_modules/encodeurl
+274 silly CHANGE node_modules/genieacs/node_modules/ee-first
+275 silly CHANGE node_modules/genieacs/node_modules/ecdsa-sig-formatter
+276 silly CHANGE node_modules/genieacs/node_modules/destroy
+277 silly CHANGE node_modules/genieacs/node_modules/delegates
+278 silly CHANGE node_modules/genieacs/node_modules/depd
+279 silly CHANGE node_modules/genieacs/node_modules/define-data-property
+280 silly CHANGE node_modules/genieacs/node_modules/deep-equal
+281 silly CHANGE node_modules/genieacs/node_modules/copy-to
+282 silly CHANGE node_modules/genieacs/node_modules/debug
+283 silly CHANGE node_modules/genieacs/node_modules/content-disposition
+284 silly CHANGE node_modules/genieacs/node_modules/cookies
+285 silly CHANGE node_modules/genieacs/node_modules/content-type
+286 silly CHANGE node_modules/genieacs/node_modules/compressible
+287 silly CHANGE node_modules/genieacs/node_modules/co-body
+288 silly CHANGE node_modules/genieacs/node_modules/co
+289 silly CHANGE node_modules/genieacs/node_modules/clean-stack
+290 silly CHANGE node_modules/genieacs/node_modules/cache-content-type
+291 silly CHANGE node_modules/genieacs/node_modules/buffer-equal-constant-time
+292 silly CHANGE node_modules/genieacs/node_modules/bytes
+293 silly CHANGE node_modules/genieacs/node_modules/call-bind
+294 silly CHANGE node_modules/genieacs/node_modules/accepts
+295 silly CHANGE node_modules/genieacs/node_modules/aggregate-error
+296 silly CHANGE node_modules/genieacs/node_modules/bson
+297 silly CHANGE node_modules/genieacs/node_modules/base64-js
+298 silly CHANGE node_modules/genieacs/node_modules/buffer
+299 silly CHANGE node_modules/genieacs/node_modules/bowser
+300 verbose cwd /opt/genieacs
+301 verbose os Linux 6.8.0-79-generic
+302 verbose node v18.20.8
+303 verbose npm  v10.8.2
+304 verbose exit 0
+305 info ok

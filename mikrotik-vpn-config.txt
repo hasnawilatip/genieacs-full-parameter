@@ -1,0 +1,53 @@
+=== KONFIGURASI VPN L2TP/IPSEC UNTUK MIKROTIK ===
+
+1. Server Details:
+   Server IP: 10.30.127.40
+   L2TP Port: 1701
+   IPSec Ports: 500, 4500
+
+2. Konfigurasi IPSec di MikroTik:
+   /ip ipsec proposal
+   add auth-algorithms=sha1 enc-algorithms=aes-256-cbc,aes-128-cbc,3des name=mikrotik-proposal pfs-group=none
+
+   /ip ipsec peer
+   add address=10.30.127.40 exchange-mode=main-l2tp generate-policy=port-strict hash-algorithm=sha1 name=vpn-server proposal=mikrotik-proposal secret="VPNPassword123!"
+
+   /ip ipsec policy
+   add dst-address=10.30.127.40/32 protocol=udp proposal=mikrotik-proposal src-address=0.0.0.0/0 tunnel=yes sa-dst-address=10.30.127.40 sa-src-address=[IP_MIKROTIK_ANDA] action=encrypt
+
+3. Konfigurasi L2TP Client di MikroTik:
+   /interface l2tp-client
+   add connect-to=10.30.127.40 disabled=no ipsec-secret="VPNPassword123!" name=l2tp-vpn password=[PASSWORD_USER] use-ipsec=yes user=[USERNAME]
+
+4. Contoh User Account:
+   Username: user1, Password: pass1
+   Username: user2, Password: pass2
+   Username: user3, Password: pass3
+   Username: mikrotik, Password: mikrotik123
+   Username: admin, Password: admin123
+   Username: test, Password: test123
+
+5. Routing (opsional):
+   /ip route
+   add distance=1 dst-address=192.168.100.0/24 gateway=l2tp-vpn
+
+6. Troubleshooting Commands untuk MikroTik:
+   /log print where topics~"ipsec"
+   /ip ipsec active-peers print
+   /interface l2tp-client monitor l2tp-vpn
+
+7. Alternatif PSK yang bisa dicoba:
+   "VPNPassword123!" (default)
+   "MikroTikVPN2024!" (alternatif)
+
+8. Server Logs untuk Debug:
+   tail -f /var/log/syslog | grep -E "(xl2tpd|charon|ipsec)"
+   journalctl -u xl2tpd -f
+   journalctl -u strongswan-starter -f
+
+=== CATATAN PENTING ===
+- Pastikan firewall MikroTik mengizinkan port 500, 4500 (UDP) dan 1701 (UDP)
+- Ganti [IP_MIKROTIK_ANDA] dengan IP public MikroTik
+- Ganti [USERNAME] dan [PASSWORD_USER] dengan account yang sudah dibuat
+- Enkripsi yang didukung: AES-256, AES-128, 3DES
+- Hash algorithm: SHA1 (kompatibel dengan MikroTik versi lama)

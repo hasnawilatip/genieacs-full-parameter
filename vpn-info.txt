@@ -1,0 +1,93 @@
+======================================
+   INFORMASI KONEKSI VPN L2TP/IPSec
+======================================
+
+�� STATUS: VPN SERVER SUDAH BERJALAN DENGAN BAIK! ��
+
+Server IP: 10.30.127.40
+Pre-shared Key (PSK): VPNPassword123!
+
+=== PENGATURAN CLIENT ===
+VPN Type: L2TP/IPSec PSK
+Server: 10.30.127.40
+Pre-shared Key: VPNPassword123!
+
+=== AKUN USER VPN ===
+1. Username: admin     Password: AdminPass123!
+2. Username: user1     Password: UserPass123!
+3. Username: user2     Password: UserPass456!
+4. Username: vpntest   Password: TestPass789!
+5. Username: john      Password: JohnPass123!
+
+=== TOOLS MANAGEMENT ===
+- Tambah user: /root/add-vpn-user.sh <username> <password>
+- List user: /root/list-vpn-users.sh
+- Diagnostic: /root/vpn-diagnostic.sh
+
+=== STATUS SERVICES ===
+✅ strongSwan (IPSec): ACTIVE - Ports 500, 4500
+✅ xl2tpd (L2TP): ACTIVE - Port 1701
+✅ IP Forwarding: ENABLED
+✅ Firewall Rules: CONFIGURED
+✅ User Authentication: 5 accounts ready
+
+=== PENGATURAN CLIENT WINDOWS ===
+1. Buka Network & Internet Settings
+2. VPN > Add VPN Connection
+3. VPN Provider: Windows (built-in)
+4. Connection name: My L2TP VPN
+5. Server name/address: 10.30.127.40
+6. VPN type: L2TP/IPSec with pre-shared key
+7. Pre-shared key: VPNPassword123!
+8. Username & Password: Gunakan salah satu akun di atas
+
+=== PENGATURAN CLIENT ANDROID ===
+1. Settings > Network & Internet > VPN
+2. Add VPN Profile
+3. Type: L2TP/IPSec PSK
+4. Server address: 10.30.127.40
+5. Pre-shared key: VPNPassword123!
+6. Username & Password: Gunakan salah satu akun di atas
+
+=== PENGATURAN CLIENT iOS ===
+1. Settings > General > VPN & Device Management > VPN
+2. Add VPN Configuration
+3. Type: L2TP
+4. Server: 10.30.127.40
+5. Account: username dari list di atas
+6. Password: password dari list di atas
+7. Secret: VPNPassword123!
+
+=== TROUBLESHOOTING ===
+Jika koneksi gagal:
+1. Pastikan firewall client mengizinkan UDP 500, 4500, 1701
+2. Jika di belakang NAT, aktifkan NAT-T
+3. Coba restart service: systemctl restart strongswan-starter xl2tpd
+4. Check logs: /root/vpn-diagnostic.sh
+
+VPN Server sudah siap digunakan! 🚀
+
+=== KONFIGURASI PPP TERBARU ===
+✅ PPP Support: ENHANCED
+✅ Authentication: CHAP, MSCHAP-v2, PAP (flexible)
+✅ Modules loaded: ppp_async, ppp_mppe, ppp_deflate
+✅ DNS Servers: 8.8.8.8, 8.8.4.4, 1.1.1.1
+✅ MTU/MRU: 1410 (optimized)
+✅ LCP Echo: 60s interval, 4 failures
+✅ Compression: Enabled
+✅ Encryption: MPPE support
+
+=== TOOLS TAMBAHAN ===
+- PPP Monitor: /root/ppp-monitor.sh
+- Enhanced Add User: /root/add-vpn-user.sh
+
+=== USER TERBARU ===
+6. Username: testppp   Password: PPPTest123!
+
+=== PPP TROUBLESHOOTING ===
+Jika ada masalah PPP:
+1. Check PPP logs: tail -f /var/log/xl2tpd.log
+2. Monitor PPP: /root/ppp-monitor.sh
+3. Check modules: lsmod | grep ppp
+4. Restart: systemctl restart xl2tpd
+

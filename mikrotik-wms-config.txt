@@ -1,0 +1,46 @@
+=== KONFIGURASI KHUSUS UNTUK USER WMS ===
+
+Server Details:
+- Server IP: 10.30.127.40
+- Username: wms
+- Password: indi
+- PSK: VPNPassword123!
+
+Langkah-langkah konfigurasi di MikroTik:
+
+1. Hapus konfigurasi VPN lama (jika ada):
+   /interface l2tp-client remove [find]
+   /ip ipsec policy remove [find]
+   /ip ipsec peer remove [find]
+   /ip ipsec proposal remove [find]
+
+2. Buat IPSec Proposal baru:
+   /ip ipsec proposal
+   add auth-algorithms=sha1 enc-algorithms=aes-128-cbc name=wms-proposal pfs-group=none
+
+3. Buat IPSec Peer:
+   /ip ipsec peer
+   add address=10.30.127.40 exchange-mode=main-l2tp generate-policy=port-strict hash-algorithm=sha1 name=wms-server proposal=wms-proposal secret="VPNPassword123!"
+
+4. Buat L2TP Client:
+   /interface l2tp-client
+   add connect-to=10.30.127.40 disabled=no ipsec-secret="VPNPassword123!" name=wms-vpn password=indi use-ipsec=yes user=wms
+
+5. Test koneksi:
+   /interface l2tp-client enable wms-vpn
+   /interface l2tp-client monitor wms-vpn
+
+6. Jika masih gagal, coba tanpa IPSec dulu:
+   /interface l2tp-client
+   add connect-to=10.30.127.40 disabled=no name=wms-simple password=indi use-ipsec=no user=wms
+
+TROUBLESHOOTING:
+- Pastikan firewall MikroTik tidak memblokir port 500, 4500, 1701
+- Cek log: /log print where topics~"ipsec,l2tp"
+- Coba ganti enkripsi ke 3des jika AES gagal
+- Pastikan waktu MikroTik sinkron dengan server
+
+ALTERNATIF PSK jika gagal:
+- "VPNPassword123!"
+- "MikroTikVPN2024!"
+- "wms-secret-2025"

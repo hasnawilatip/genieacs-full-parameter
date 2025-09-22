@@ -1,0 +1,751 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/.npmrc
+5 silly config load:file:/usr/etc/npmrc
+6 verbose title npm install genieacs@1.2.13
+7 verbose argv "install" "--global" "genieacs@1.2.13"
+8 verbose logfile logs-max:10 dir:/root/.npm/_logs/2025-09-22T02_52_18_358Z-
+9 verbose logfile /root/.npm/_logs/2025-09-22T02_52_18_358Z-debug-0.log
+10 silly packumentCache heap:1056964608 maxSize:264241152 maxEntrySize:132120576
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest genieacs@1.2.13
+14 silly packumentCache full:https://registry.npmjs.org/genieacs cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/npm 327ms
+16 http fetch GET 200 https://registry.npmjs.org/genieacs 747ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/genieacs set size:undefined disposed:false
+18 silly placeDep ROOT genieacs@1.2.13 OK for:  want: 1.2.13
+19 silly fetch manifest @breejs/later@^4.2.0
+20 silly packumentCache full:https://registry.npmjs.org/@breejs%2flater cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@breejs%2flater 1455ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/@breejs%2flater set size:undefined disposed:false
+23 silly fetch manifest bson@^4.7.2
+24 silly packumentCache full:https://registry.npmjs.org/bson cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/bson 84ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/bson set size:undefined disposed:false
+27 silly fetch manifest espresso-iisojs@^1.0.8
+28 silly packumentCache full:https://registry.npmjs.org/espresso-iisojs cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/espresso-iisojs 282ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/espresso-iisojs set size:undefined disposed:false
+31 silly fetch manifest iconv-lite@^0.6.3
+32 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/iconv-lite 53ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:undefined disposed:false
+35 silly fetch manifest ipaddr.js@^2.2.0
+36 silly packumentCache full:https://registry.npmjs.org/ipaddr.js cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/ipaddr.js 57ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/ipaddr.js set size:undefined disposed:false
+39 silly fetch manifest jsonwebtoken@^9.0.2
+40 silly packumentCache full:https://registry.npmjs.org/jsonwebtoken cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/jsonwebtoken 51ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/jsonwebtoken set size:undefined disposed:false
+43 silly fetch manifest koa@^2.15.3
+44 silly packumentCache full:https://registry.npmjs.org/koa cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/koa 74ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/koa set size:undefined disposed:false
+47 silly fetch manifest koa-bodyparser@^4.3.0
+48 silly packumentCache full:https://registry.npmjs.org/koa-bodyparser cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/koa-bodyparser 648ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/koa-bodyparser set size:undefined disposed:false
+51 silly fetch manifest koa-compress@^5.1.0
+52 silly packumentCache full:https://registry.npmjs.org/koa-compress cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/koa-compress 67ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/koa-compress set size:undefined disposed:false
+55 silly fetch manifest koa-jwt@^4.0.3
+56 silly packumentCache full:https://registry.npmjs.org/koa-jwt cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/koa-jwt 267ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/koa-jwt set size:undefined disposed:false
+59 silly fetch manifest koa-router@^12.0.0
+60 silly packumentCache full:https://registry.npmjs.org/koa-router cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/koa-router 74ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/koa-router set size:undefined disposed:false
+63 silly fetch manifest koa-static@^5.0.0
+64 silly packumentCache full:https://registry.npmjs.org/koa-static cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/koa-static 46ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/koa-static set size:undefined disposed:false
+67 silly fetch manifest mongodb@^4.16.0
+68 silly packumentCache full:https://registry.npmjs.org/mongodb cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/mongodb 174ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/mongodb set size:undefined disposed:false
+71 silly fetch manifest parsimmon@^1.18.1
+72 silly packumentCache full:https://registry.npmjs.org/parsimmon cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/parsimmon 263ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/parsimmon set size:undefined disposed:false
+75 silly fetch manifest seedrandom@^3.0.5
+76 silly packumentCache full:https://registry.npmjs.org/seedrandom cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/seedrandom 55ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/seedrandom set size:undefined disposed:false
+79 silly reify moves {}
+80 silly tarball no local data for genieacs@https://registry.npmjs.org/genieacs/-/genieacs-1.2.13.tgz. Extracting by manifest.
+81 http fetch GET 200 https://registry.npmjs.org/genieacs/-/genieacs-1.2.13.tgz 176ms (cache miss)
+82 silly tarball no local data for ylru@https://registry.npmjs.org/ylru/-/ylru-1.3.2.tgz. Extracting by manifest.
+83 silly tarball no local data for yallist@https://registry.npmjs.org/yallist/-/yallist-4.0.0.tgz. Extracting by manifest.
+84 silly tarball no local data for whatwg-url@https://registry.npmjs.org/whatwg-url/-/whatwg-url-11.0.0.tgz. Extracting by manifest.
+85 silly tarball no local data for webidl-conversions@https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-7.0.0.tgz. Extracting by manifest.
+86 silly tarball no local data for vary@https://registry.npmjs.org/vary/-/vary-1.1.2.tgz. Extracting by manifest.
+87 silly tarball no local data for uuid@https://registry.npmjs.org/uuid/-/uuid-8.3.2.tgz. Extracting by manifest.
+88 silly tarball no local data for unpipe@https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz. Extracting by manifest.
+89 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-5.26.5.tgz. Extracting by manifest.
+90 silly tarball no local data for type-is@https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz. Extracting by manifest.
+91 silly tarball no local data for tsscmp@https://registry.npmjs.org/tsscmp/-/tsscmp-1.0.6.tgz. Extracting by manifest.
+92 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-2.6.2.tgz. Extracting by manifest.
+93 silly tarball no local data for tr46@https://registry.npmjs.org/tr46/-/tr46-3.0.0.tgz. Extracting by manifest.
+94 silly tarball no local data for toidentifier@https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz. Extracting by manifest.
+95 silly tarball no local data for strnum@https://registry.npmjs.org/strnum/-/strnum-1.0.5.tgz. Extracting by manifest.
+96 silly tarball no local data for statuses@https://registry.npmjs.org/statuses/-/statuses-1.5.0.tgz. Extracting by manifest.
+97 silly tarball no local data for sprintf-js@https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.1.3.tgz. Extracting by manifest.
+98 silly tarball no local data for sparse-bitfield@https://registry.npmjs.org/sparse-bitfield/-/sparse-bitfield-3.0.3.tgz. Extracting by manifest.
+99 silly tarball no local data for socks@https://registry.npmjs.org/socks/-/socks-2.8.1.tgz. Extracting by manifest.
+100 silly tarball no local data for smart-buffer@https://registry.npmjs.org/smart-buffer/-/smart-buffer-4.2.0.tgz. Extracting by manifest.
+101 silly tarball no local data for side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.0.6.tgz. Extracting by manifest.
+102 silly tarball no local data for setprototypeof@https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz. Extracting by manifest.
+103 silly tarball no local data for set-function-length@https://registry.npmjs.org/set-function-length/-/set-function-length-1.2.2.tgz. Extracting by manifest.
+104 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.6.0.tgz. Extracting by manifest.
+105 silly tarball no local data for seedrandom@https://registry.npmjs.org/seedrandom/-/seedrandom-3.0.5.tgz. Extracting by manifest.
+106 silly tarball no local data for safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz. Extracting by manifest.
+107 silly tarball no local data for safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz. Extracting by manifest.
+108 silly tarball no local data for resolve-path@https://registry.npmjs.org/resolve-path/-/resolve-path-1.4.0.tgz. Extracting by manifest.
+109 silly tarball no local data for setprototypeof@https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.1.0.tgz. Extracting by manifest.
+110 silly tarball no local data for inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.3.tgz. Extracting by manifest.
+111 silly tarball no local data for http-errors@https://registry.npmjs.org/http-errors/-/http-errors-1.6.3.tgz. Extracting by manifest.
+112 silly tarball no local data for depd@https://registry.npmjs.org/depd/-/depd-1.1.2.tgz. Extracting by manifest.
+113 silly tarball no local data for raw-body@https://registry.npmjs.org/raw-body/-/raw-body-2.5.2.tgz. Extracting by manifest.
+114 silly tarball no local data for statuses@https://registry.npmjs.org/statuses/-/statuses-2.0.1.tgz. Extracting by manifest.
+115 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz. Extracting by manifest.
+116 silly tarball no local data for http-errors@https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz. Extracting by manifest.
+117 silly tarball no local data for qs@https://registry.npmjs.org/qs/-/qs-6.12.0.tgz. Extracting by manifest.
+118 silly tarball no local data for punycode@https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz. Extracting by manifest.
+119 silly tarball no local data for path-to-regexp@https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-6.2.1.tgz. Extracting by manifest.
+120 silly tarball no local data for path-is-absolute@https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz. Extracting by manifest.
+121 silly tarball no local data for parsimmon@https://registry.npmjs.org/parsimmon/-/parsimmon-1.18.1.tgz. Extracting by manifest.
+122 silly tarball no local data for parseurl@https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz. Extracting by manifest.
+123 silly tarball no local data for p-some@https://registry.npmjs.org/p-some/-/p-some-4.1.0.tgz. Extracting by manifest.
+124 silly tarball no local data for p-cancelable@https://registry.npmjs.org/p-cancelable/-/p-cancelable-2.1.1.tgz. Extracting by manifest.
+125 silly tarball no local data for p-any@https://registry.npmjs.org/p-any/-/p-any-2.1.0.tgz. Extracting by manifest.
+126 silly tarball no local data for type-fest@https://registry.npmjs.org/type-fest/-/type-fest-0.3.1.tgz. Extracting by manifest.
+127 silly tarball no local data for only@https://registry.npmjs.org/only/-/only-0.0.2.tgz. Extracting by manifest.
+128 silly tarball no local data for on-finished@https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz. Extracting by manifest.
+129 silly tarball no local data for object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.1.tgz. Extracting by manifest.
+130 silly tarball no local data for negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz. Extracting by manifest.
+131 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.2.tgz. Extracting by manifest.
+132 silly tarball no local data for mongodb-connection-string-url@https://registry.npmjs.org/mongodb-connection-string-url/-/mongodb-connection-string-url-2.6.0.tgz. Extracting by manifest.
+133 silly tarball no local data for mongodb@https://registry.npmjs.org/mongodb/-/mongodb-4.17.2.tgz. Extracting by manifest.
+134 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+135 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+136 silly tarball no local data for methods@https://registry.npmjs.org/methods/-/methods-1.1.2.tgz. Extracting by manifest.
+137 silly tarball no local data for memory-pager@https://registry.npmjs.org/memory-pager/-/memory-pager-1.5.0.tgz. Extracting by manifest.
+138 silly tarball no local data for media-typer@https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz. Extracting by manifest.
+139 silly tarball no local data for lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-6.0.0.tgz. Extracting by manifest.
+140 silly tarball no local data for lodash.once@https://registry.npmjs.org/lodash.once/-/lodash.once-4.1.1.tgz. Extracting by manifest.
+141 silly tarball no local data for lodash.isstring@https://registry.npmjs.org/lodash.isstring/-/lodash.isstring-4.0.1.tgz. Extracting by manifest.
+142 silly tarball no local data for lodash.isplainobject@https://registry.npmjs.org/lodash.isplainobject/-/lodash.isplainobject-4.0.6.tgz. Extracting by manifest.
+143 silly tarball no local data for lodash.isnumber@https://registry.npmjs.org/lodash.isnumber/-/lodash.isnumber-3.0.3.tgz. Extracting by manifest.
+144 silly tarball no local data for lodash.isinteger@https://registry.npmjs.org/lodash.isinteger/-/lodash.isinteger-4.0.4.tgz. Extracting by manifest.
+145 silly tarball no local data for lodash.isboolean@https://registry.npmjs.org/lodash.isboolean/-/lodash.isboolean-3.0.3.tgz. Extracting by manifest.
+146 silly tarball no local data for lodash.includes@https://registry.npmjs.org/lodash.includes/-/lodash.includes-4.3.0.tgz. Extracting by manifest.
+147 silly tarball no local data for koa-unless@https://registry.npmjs.org/koa-unless/-/koa-unless-1.0.7.tgz. Extracting by manifest.
+148 silly tarball no local data for koa-static@https://registry.npmjs.org/koa-static/-/koa-static-5.0.0.tgz. Extracting by manifest.
+149 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz. Extracting by manifest.
+150 silly tarball no local data for koa-send@https://registry.npmjs.org/koa-send/-/koa-send-5.0.1.tgz. Extracting by manifest.
+151 silly tarball no local data for koa-router@https://registry.npmjs.org/koa-router/-/koa-router-12.0.1.tgz. Extracting by manifest.
+152 silly tarball no local data for statuses@https://registry.npmjs.org/statuses/-/statuses-2.0.1.tgz. Extracting by manifest.
+153 silly tarball no local data for http-errors@https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz. Extracting by manifest.
+154 silly tarball no local data for koa-jwt@https://registry.npmjs.org/koa-jwt/-/koa-jwt-4.0.4.tgz. Extracting by manifest.
+155 silly tarball no local data for koa-is-json@https://registry.npmjs.org/koa-is-json/-/koa-is-json-1.0.0.tgz. Extracting by manifest.
+156 silly tarball no local data for koa-convert@https://registry.npmjs.org/koa-convert/-/koa-convert-2.0.0.tgz. Extracting by manifest.
+157 silly tarball no local data for koa-compress@https://registry.npmjs.org/koa-compress/-/koa-compress-5.1.1.tgz. Extracting by manifest.
+158 silly tarball no local data for koa-compose@https://registry.npmjs.org/koa-compose/-/koa-compose-4.1.0.tgz. Extracting by manifest.
+159 silly tarball no local data for koa-bodyparser@https://registry.npmjs.org/koa-bodyparser/-/koa-bodyparser-4.4.1.tgz. Extracting by manifest.
+160 silly tarball no local data for koa@https://registry.npmjs.org/koa/-/koa-2.15.3.tgz. Extracting by manifest.
+161 silly tarball no local data for keygrip@https://registry.npmjs.org/keygrip/-/keygrip-1.1.0.tgz. Extracting by manifest.
+162 silly tarball no local data for jws@https://registry.npmjs.org/jws/-/jws-3.2.2.tgz. Extracting by manifest.
+163 silly tarball no local data for jwa@https://registry.npmjs.org/jwa/-/jwa-1.4.1.tgz. Extracting by manifest.
+164 silly tarball no local data for jsonwebtoken@https://registry.npmjs.org/jsonwebtoken/-/jsonwebtoken-9.0.2.tgz. Extracting by manifest.
+165 silly tarball no local data for jsbn@https://registry.npmjs.org/jsbn/-/jsbn-1.1.0.tgz. Extracting by manifest.
+166 silly tarball no local data for is-generator-function@https://registry.npmjs.org/is-generator-function/-/is-generator-function-1.0.10.tgz. Extracting by manifest.
+167 silly tarball no local data for ipaddr.js@https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.2.0.tgz. Extracting by manifest.
+168 silly tarball no local data for ip-address@https://registry.npmjs.org/ip-address/-/ip-address-9.0.5.tgz. Extracting by manifest.
+169 silly tarball no local data for inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz. Extracting by manifest.
+170 silly tarball no local data for inflation@https://registry.npmjs.org/inflation/-/inflation-2.1.0.tgz. Extracting by manifest.
+171 silly tarball no local data for indent-string@https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz. Extracting by manifest.
+172 silly tarball no local data for ieee754@https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz. Extracting by manifest.
+173 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz. Extracting by manifest.
+174 silly tarball no local data for http-errors@https://registry.npmjs.org/http-errors/-/http-errors-1.8.1.tgz. Extracting by manifest.
+175 silly tarball no local data for depd@https://registry.npmjs.org/depd/-/depd-1.1.2.tgz. Extracting by manifest.
+176 silly tarball no local data for http-assert@https://registry.npmjs.org/http-assert/-/http-assert-1.5.0.tgz. Extracting by manifest.
+177 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz. Extracting by manifest.
+178 silly tarball no local data for has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+179 silly tarball no local data for has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.0.3.tgz. Extracting by manifest.
+180 silly tarball no local data for has-proto@https://registry.npmjs.org/has-proto/-/has-proto-1.0.3.tgz. Extracting by manifest.
+181 silly tarball no local data for has-property-descriptors@https://registry.npmjs.org/has-property-descriptors/-/has-property-descriptors-1.0.2.tgz. Extracting by manifest.
+182 silly tarball no local data for gopd@https://registry.npmjs.org/gopd/-/gopd-1.0.1.tgz. Extracting by manifest.
+183 silly tarball no local data for get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.2.4.tgz. Extracting by manifest.
+184 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+185 silly tarball no local data for fresh@https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz. Extracting by manifest.
+186 silly tarball no local data for fast-xml-parser@https://registry.npmjs.org/fast-xml-parser/-/fast-xml-parser-4.2.5.tgz. Extracting by manifest.
+187 silly tarball no local data for espresso-iisojs@https://registry.npmjs.org/espresso-iisojs/-/espresso-iisojs-1.0.8.tgz. Extracting by manifest.
+188 silly tarball no local data for escape-html@https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz. Extracting by manifest.
+189 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+190 silly tarball no local data for es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.0.tgz. Extracting by manifest.
+191 silly tarball no local data for encodeurl@https://registry.npmjs.org/encodeurl/-/encodeurl-1.0.2.tgz. Extracting by manifest.
+192 silly tarball no local data for ee-first@https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz. Extracting by manifest.
+193 silly tarball no local data for ecdsa-sig-formatter@https://registry.npmjs.org/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz. Extracting by manifest.
+194 silly tarball no local data for destroy@https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz. Extracting by manifest.
+195 silly tarball no local data for depd@https://registry.npmjs.org/depd/-/depd-2.0.0.tgz. Extracting by manifest.
+196 silly tarball no local data for delegates@https://registry.npmjs.org/delegates/-/delegates-1.0.0.tgz. Extracting by manifest.
+197 silly tarball no local data for define-data-property@https://registry.npmjs.org/define-data-property/-/define-data-property-1.1.4.tgz. Extracting by manifest.
+198 silly tarball no local data for deep-equal@https://registry.npmjs.org/deep-equal/-/deep-equal-1.0.1.tgz. Extracting by manifest.
+199 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.3.4.tgz. Extracting by manifest.
+200 silly tarball no local data for copy-to@https://registry.npmjs.org/copy-to/-/copy-to-2.0.1.tgz. Extracting by manifest.
+201 silly tarball no local data for cookies@https://registry.npmjs.org/cookies/-/cookies-0.9.1.tgz. Extracting by manifest.
+202 silly tarball no local data for content-type@https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz. Extracting by manifest.
+203 silly tarball no local data for content-disposition@https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz. Extracting by manifest.
+204 silly tarball no local data for compressible@https://registry.npmjs.org/compressible/-/compressible-2.0.18.tgz. Extracting by manifest.
+205 silly tarball no local data for co-body@https://registry.npmjs.org/co-body/-/co-body-6.1.0.tgz. Extracting by manifest.
+206 silly tarball no local data for co@https://registry.npmjs.org/co/-/co-4.6.0.tgz. Extracting by manifest.
+207 silly tarball no local data for clean-stack@https://registry.npmjs.org/clean-stack/-/clean-stack-2.2.0.tgz. Extracting by manifest.
+208 silly tarball no local data for call-bind@https://registry.npmjs.org/call-bind/-/call-bind-1.0.7.tgz. Extracting by manifest.
+209 silly tarball no local data for cache-content-type@https://registry.npmjs.org/cache-content-type/-/cache-content-type-1.0.1.tgz. Extracting by manifest.
+210 silly tarball no local data for bytes@https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz. Extracting by manifest.
+211 silly tarball no local data for buffer-equal-constant-time@https://registry.npmjs.org/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz. Extracting by manifest.
+212 silly tarball no local data for buffer@https://registry.npmjs.org/buffer/-/buffer-5.7.1.tgz. Extracting by manifest.
+213 silly tarball no local data for bson@https://registry.npmjs.org/bson/-/bson-4.7.2.tgz. Extracting by manifest.
+214 silly tarball no local data for bowser@https://registry.npmjs.org/bowser/-/bowser-2.11.0.tgz. Extracting by manifest.
+215 silly tarball no local data for base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz. Extracting by manifest.
+216 silly tarball no local data for aggregate-error@https://registry.npmjs.org/aggregate-error/-/aggregate-error-3.1.0.tgz. Extracting by manifest.
+217 silly tarball no local data for accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz. Extracting by manifest.
+218 silly tarball no local data for @types/whatwg-url@https://registry.npmjs.org/@types/whatwg-url/-/whatwg-url-8.2.2.tgz. Extracting by manifest.
+219 silly tarball no local data for @types/webidl-conversions@https://registry.npmjs.org/@types/webidl-conversions/-/webidl-conversions-7.0.3.tgz. Extracting by manifest.
+220 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-20.14.2.tgz. Extracting by manifest.
+221 silly tarball no local data for @smithy/util-utf8@https://registry.npmjs.org/@smithy/util-utf8/-/util-utf8-2.3.0.tgz. Extracting by manifest.
+222 silly tarball no local data for @smithy/util-uri-escape@https://registry.npmjs.org/@smithy/util-uri-escape/-/util-uri-escape-2.2.0.tgz. Extracting by manifest.
+223 silly tarball no local data for @smithy/util-stream@https://registry.npmjs.org/@smithy/util-stream/-/util-stream-2.2.0.tgz. Extracting by manifest.
+224 silly tarball no local data for @smithy/util-retry@https://registry.npmjs.org/@smithy/util-retry/-/util-retry-2.2.0.tgz. Extracting by manifest.
+225 silly tarball no local data for @smithy/util-middleware@https://registry.npmjs.org/@smithy/util-middleware/-/util-middleware-2.2.0.tgz. Extracting by manifest.
+226 silly tarball no local data for @smithy/util-hex-encoding@https://registry.npmjs.org/@smithy/util-hex-encoding/-/util-hex-encoding-2.2.0.tgz. Extracting by manifest.
+227 silly tarball no local data for @smithy/util-endpoints@https://registry.npmjs.org/@smithy/util-endpoints/-/util-endpoints-1.2.0.tgz. Extracting by manifest.
+228 silly tarball no local data for @smithy/util-defaults-mode-node@https://registry.npmjs.org/@smithy/util-defaults-mode-node/-/util-defaults-mode-node-2.3.0.tgz. Extracting by manifest.
+229 silly tarball no local data for @smithy/util-defaults-mode-browser@https://registry.npmjs.org/@smithy/util-defaults-mode-browser/-/util-defaults-mode-browser-2.2.0.tgz. Extracting by manifest.
+230 silly tarball no local data for @smithy/util-config-provider@https://registry.npmjs.org/@smithy/util-config-provider/-/util-config-provider-2.3.0.tgz. Extracting by manifest.
+231 silly tarball no local data for @smithy/util-buffer-from@https://registry.npmjs.org/@smithy/util-buffer-from/-/util-buffer-from-2.2.0.tgz. Extracting by manifest.
+232 silly tarball no local data for @smithy/util-body-length-node@https://registry.npmjs.org/@smithy/util-body-length-node/-/util-body-length-node-2.3.0.tgz. Extracting by manifest.
+233 silly tarball no local data for @smithy/util-body-length-browser@https://registry.npmjs.org/@smithy/util-body-length-browser/-/util-body-length-browser-2.2.0.tgz. Extracting by manifest.
+234 silly tarball no local data for @smithy/util-base64@https://registry.npmjs.org/@smithy/util-base64/-/util-base64-2.3.0.tgz. Extracting by manifest.
+235 silly tarball no local data for @smithy/url-parser@https://registry.npmjs.org/@smithy/url-parser/-/url-parser-2.2.0.tgz. Extracting by manifest.
+236 silly tarball no local data for @smithy/types@https://registry.npmjs.org/@smithy/types/-/types-2.12.0.tgz. Extracting by manifest.
+237 silly tarball no local data for @smithy/smithy-client@https://registry.npmjs.org/@smithy/smithy-client/-/smithy-client-2.5.0.tgz. Extracting by manifest.
+238 silly tarball no local data for @smithy/signature-v4@https://registry.npmjs.org/@smithy/signature-v4/-/signature-v4-2.2.0.tgz. Extracting by manifest.
+239 silly tarball no local data for @smithy/shared-ini-file-loader@https://registry.npmjs.org/@smithy/shared-ini-file-loader/-/shared-ini-file-loader-2.4.0.tgz. Extracting by manifest.
+240 silly tarball no local data for @smithy/service-error-classification@https://registry.npmjs.org/@smithy/service-error-classification/-/service-error-classification-2.1.5.tgz. Extracting by manifest.
+241 silly tarball no local data for @smithy/querystring-parser@https://registry.npmjs.org/@smithy/querystring-parser/-/querystring-parser-2.2.0.tgz. Extracting by manifest.
+242 silly tarball no local data for @smithy/querystring-builder@https://registry.npmjs.org/@smithy/querystring-builder/-/querystring-builder-2.2.0.tgz. Extracting by manifest.
+243 silly tarball no local data for @smithy/protocol-http@https://registry.npmjs.org/@smithy/protocol-http/-/protocol-http-3.3.0.tgz. Extracting by manifest.
+244 silly tarball no local data for @smithy/property-provider@https://registry.npmjs.org/@smithy/property-provider/-/property-provider-2.2.0.tgz. Extracting by manifest.
+245 silly tarball no local data for @smithy/node-http-handler@https://registry.npmjs.org/@smithy/node-http-handler/-/node-http-handler-2.5.0.tgz. Extracting by manifest.
+246 silly tarball no local data for @smithy/node-config-provider@https://registry.npmjs.org/@smithy/node-config-provider/-/node-config-provider-2.3.0.tgz. Extracting by manifest.
+247 silly tarball no local data for @smithy/middleware-stack@https://registry.npmjs.org/@smithy/middleware-stack/-/middleware-stack-2.2.0.tgz. Extracting by manifest.
+248 silly tarball no local data for @smithy/middleware-serde@https://registry.npmjs.org/@smithy/middleware-serde/-/middleware-serde-2.3.0.tgz. Extracting by manifest.
+249 silly tarball no local data for @smithy/middleware-retry@https://registry.npmjs.org/@smithy/middleware-retry/-/middleware-retry-2.2.0.tgz. Extracting by manifest.
+250 silly tarball no local data for @smithy/middleware-endpoint@https://registry.npmjs.org/@smithy/middleware-endpoint/-/middleware-endpoint-2.5.0.tgz. Extracting by manifest.
+251 silly tarball no local data for @smithy/middleware-content-length@https://registry.npmjs.org/@smithy/middleware-content-length/-/middleware-content-length-2.2.0.tgz. Extracting by manifest.
+252 silly tarball no local data for @smithy/is-array-buffer@https://registry.npmjs.org/@smithy/is-array-buffer/-/is-array-buffer-2.2.0.tgz. Extracting by manifest.
+253 silly tarball no local data for @smithy/invalid-dependency@https://registry.npmjs.org/@smithy/invalid-dependency/-/invalid-dependency-2.2.0.tgz. Extracting by manifest.
+254 silly tarball no local data for @smithy/hash-node@https://registry.npmjs.org/@smithy/hash-node/-/hash-node-2.2.0.tgz. Extracting by manifest.
+255 silly tarball no local data for @smithy/fetch-http-handler@https://registry.npmjs.org/@smithy/fetch-http-handler/-/fetch-http-handler-2.5.0.tgz. Extracting by manifest.
+256 silly tarball no local data for @smithy/eventstream-codec@https://registry.npmjs.org/@smithy/eventstream-codec/-/eventstream-codec-2.2.0.tgz. Extracting by manifest.
+257 silly tarball no local data for @smithy/credential-provider-imds@https://registry.npmjs.org/@smithy/credential-provider-imds/-/credential-provider-imds-2.3.0.tgz. Extracting by manifest.
+258 silly tarball no local data for @smithy/core@https://registry.npmjs.org/@smithy/core/-/core-1.4.0.tgz. Extracting by manifest.
+259 silly tarball no local data for @smithy/config-resolver@https://registry.npmjs.org/@smithy/config-resolver/-/config-resolver-2.2.0.tgz. Extracting by manifest.
+260 silly tarball no local data for @smithy/abort-controller@https://registry.npmjs.org/@smithy/abort-controller/-/abort-controller-2.2.0.tgz. Extracting by manifest.
+261 silly tarball no local data for @mongodb-js/saslprep@https://registry.npmjs.org/@mongodb-js/saslprep/-/saslprep-1.1.5.tgz. Extracting by manifest.
+262 silly tarball no local data for @breejs/later@https://registry.npmjs.org/@breejs/later/-/later-4.2.0.tgz. Extracting by manifest.
+263 silly tarball no local data for @aws-sdk/util-utf8-browser@https://registry.npmjs.org/@aws-sdk/util-utf8-browser/-/util-utf8-browser-3.259.0.tgz. Extracting by manifest.
+264 silly tarball no local data for @aws-sdk/util-user-agent-node@https://registry.npmjs.org/@aws-sdk/util-user-agent-node/-/util-user-agent-node-3.535.0.tgz. Extracting by manifest.
+265 silly tarball no local data for @aws-sdk/util-user-agent-browser@https://registry.npmjs.org/@aws-sdk/util-user-agent-browser/-/util-user-agent-browser-3.535.0.tgz. Extracting by manifest.
+266 silly tarball no local data for @aws-sdk/util-locate-window@https://registry.npmjs.org/@aws-sdk/util-locate-window/-/util-locate-window-3.535.0.tgz. Extracting by manifest.
+267 silly tarball no local data for @aws-sdk/util-endpoints@https://registry.npmjs.org/@aws-sdk/util-endpoints/-/util-endpoints-3.535.0.tgz. Extracting by manifest.
+268 silly tarball no local data for @aws-sdk/types@https://registry.npmjs.org/@aws-sdk/types/-/types-3.535.0.tgz. Extracting by manifest.
+269 silly tarball no local data for @aws-sdk/token-providers@https://registry.npmjs.org/@aws-sdk/token-providers/-/token-providers-3.535.0.tgz. Extracting by manifest.
+270 silly tarball no local data for @aws-sdk/region-config-resolver@https://registry.npmjs.org/@aws-sdk/region-config-resolver/-/region-config-resolver-3.535.0.tgz. Extracting by manifest.
+271 silly tarball no local data for @aws-sdk/middleware-user-agent@https://registry.npmjs.org/@aws-sdk/middleware-user-agent/-/middleware-user-agent-3.535.0.tgz. Extracting by manifest.
+272 silly tarball no local data for @aws-sdk/middleware-recursion-detection@https://registry.npmjs.org/@aws-sdk/middleware-recursion-detection/-/middleware-recursion-detection-3.535.0.tgz. Extracting by manifest.
+273 silly tarball no local data for @aws-sdk/middleware-logger@https://registry.npmjs.org/@aws-sdk/middleware-logger/-/middleware-logger-3.535.0.tgz. Extracting by manifest.
+274 silly tarball no local data for @aws-sdk/middleware-host-header@https://registry.npmjs.org/@aws-sdk/middleware-host-header/-/middleware-host-header-3.535.0.tgz. Extracting by manifest.
+275 silly tarball no local data for @aws-sdk/credential-providers@https://registry.npmjs.org/@aws-sdk/credential-providers/-/credential-providers-3.535.0.tgz. Extracting by manifest.
+276 silly tarball no local data for @aws-sdk/credential-provider-web-identity@https://registry.npmjs.org/@aws-sdk/credential-provider-web-identity/-/credential-provider-web-identity-3.535.0.tgz. Extracting by manifest.
+277 silly tarball no local data for @aws-sdk/credential-provider-sso@https://registry.npmjs.org/@aws-sdk/credential-provider-sso/-/credential-provider-sso-3.535.0.tgz. Extracting by manifest.
+278 silly tarball no local data for @aws-sdk/credential-provider-process@https://registry.npmjs.org/@aws-sdk/credential-provider-process/-/credential-provider-process-3.535.0.tgz. Extracting by manifest.
+279 silly tarball no local data for @aws-sdk/credential-provider-node@https://registry.npmjs.org/@aws-sdk/credential-provider-node/-/credential-provider-node-3.535.0.tgz. Extracting by manifest.
+280 silly tarball no local data for @aws-sdk/credential-provider-ini@https://registry.npmjs.org/@aws-sdk/credential-provider-ini/-/credential-provider-ini-3.535.0.tgz. Extracting by manifest.
+281 silly tarball no local data for @aws-sdk/credential-provider-http@https://registry.npmjs.org/@aws-sdk/credential-provider-http/-/credential-provider-http-3.535.0.tgz. Extracting by manifest.
+282 silly tarball no local data for @aws-sdk/credential-provider-env@https://registry.npmjs.org/@aws-sdk/credential-provider-env/-/credential-provider-env-3.535.0.tgz. Extracting by manifest.
+283 silly tarball no local data for @aws-sdk/credential-provider-cognito-identity@https://registry.npmjs.org/@aws-sdk/credential-provider-cognito-identity/-/credential-provider-cognito-identity-3.535.0.tgz. Extracting by manifest.
+284 silly tarball no local data for @aws-sdk/core@https://registry.npmjs.org/@aws-sdk/core/-/core-3.535.0.tgz. Extracting by manifest.
+285 silly tarball no local data for @aws-sdk/client-sts@https://registry.npmjs.org/@aws-sdk/client-sts/-/client-sts-3.535.0.tgz. Extracting by manifest.
+286 silly tarball no local data for @aws-sdk/client-sso-oidc@https://registry.npmjs.org/@aws-sdk/client-sso-oidc/-/client-sso-oidc-3.535.0.tgz. Extracting by manifest.
+287 silly tarball no local data for @aws-sdk/client-sso@https://registry.npmjs.org/@aws-sdk/client-sso/-/client-sso-3.535.0.tgz. Extracting by manifest.
+288 silly tarball no local data for @aws-sdk/client-cognito-identity@https://registry.npmjs.org/@aws-sdk/client-cognito-identity/-/client-cognito-identity-3.535.0.tgz. Extracting by manifest.
+289 silly tarball no local data for @aws-crypto/util@https://registry.npmjs.org/@aws-crypto/util/-/util-3.0.0.tgz. Extracting by manifest.
+290 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz. Extracting by manifest.
+291 silly tarball no local data for @aws-crypto/supports-web-crypto@https://registry.npmjs.org/@aws-crypto/supports-web-crypto/-/supports-web-crypto-3.0.0.tgz. Extracting by manifest.
+292 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz. Extracting by manifest.
+293 silly tarball no local data for @aws-crypto/sha256-js@https://registry.npmjs.org/@aws-crypto/sha256-js/-/sha256-js-3.0.0.tgz. Extracting by manifest.
+294 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz. Extracting by manifest.
+295 silly tarball no local data for @aws-crypto/sha256-browser@https://registry.npmjs.org/@aws-crypto/sha256-browser/-/sha256-browser-3.0.0.tgz. Extracting by manifest.
+296 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz. Extracting by manifest.
+297 silly tarball no local data for @aws-crypto/ie11-detection@https://registry.npmjs.org/@aws-crypto/ie11-detection/-/ie11-detection-3.0.0.tgz. Extracting by manifest.
+298 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz. Extracting by manifest.
+299 silly tarball no local data for @aws-crypto/crc32@https://registry.npmjs.org/@aws-crypto/crc32/-/crc32-3.0.0.tgz. Extracting by manifest.
+300 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz. Extracting by manifest.
+301 http fetch GET 200 https://registry.npmjs.org/ylru/-/ylru-1.3.2.tgz 792ms (cache miss)
+302 http fetch GET 200 https://registry.npmjs.org/yallist/-/yallist-4.0.0.tgz 792ms (cache miss)
+303 http fetch GET 200 https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.1.3.tgz 2029ms (cache miss)
+304 http fetch GET 200 https://registry.npmjs.org/sparse-bitfield/-/sparse-bitfield-3.0.3.tgz 2028ms (cache miss)
+305 http fetch GET 200 https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz 2256ms (cache miss)
+306 http fetch GET 200 https://registry.npmjs.org/statuses/-/statuses-1.5.0.tgz 2238ms (cache miss)
+307 http fetch GET 200 https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz 2319ms (cache miss)
+308 http fetch GET 200 https://registry.npmjs.org/vary/-/vary-1.1.2.tgz 2399ms (cache miss)
+309 http fetch GET 200 https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz 2491ms (cache miss)
+310 http fetch GET 200 https://registry.npmjs.org/tsscmp/-/tsscmp-1.0.6.tgz 2502ms (cache miss)
+311 http fetch GET 200 https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz 2493ms (cache miss)
+312 http fetch GET 200 https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.1.0.tgz 2486ms (cache miss)
+313 http fetch GET 200 https://registry.npmjs.org/p-cancelable/-/p-cancelable-2.1.1.tgz 2461ms (cache miss)
+314 http fetch GET 200 https://registry.npmjs.org/strnum/-/strnum-1.0.5.tgz 2589ms (cache miss)
+315 http fetch GET 200 https://registry.npmjs.org/inherits/-/inherits-2.0.3.tgz 2565ms (cache miss)
+316 http fetch GET 200 https://registry.npmjs.org/only/-/only-0.0.2.tgz 2535ms (cache miss)
+317 http fetch GET 200 https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz 2547ms (cache miss)
+318 http fetch GET 200 https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-7.0.0.tgz 2663ms (cache miss)
+319 http fetch GET 200 https://registry.npmjs.org/resolve-path/-/resolve-path-1.4.0.tgz 2620ms (cache miss)
+320 http fetch GET 200 https://registry.npmjs.org/raw-body/-/raw-body-2.5.2.tgz 2616ms (cache miss)
+321 http fetch GET 200 https://registry.npmjs.org/p-any/-/p-any-2.1.0.tgz 2593ms (cache miss)
+322 http fetch GET 200 https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz 2590ms (cache miss)
+323 http fetch GET 200 https://registry.npmjs.org/mongodb-connection-string-url/-/mongodb-connection-string-url-2.6.0.tgz 2585ms (cache miss)
+324 http fetch GET 200 https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz 2572ms (cache miss)
+325 http fetch GET 200 https://registry.npmjs.org/lodash.isplainobject/-/lodash.isplainobject-4.0.6.tgz 2567ms (cache miss)
+326 http fetch GET 200 https://registry.npmjs.org/lodash.isnumber/-/lodash.isnumber-3.0.3.tgz 2566ms (cache miss)
+327 http fetch GET 200 https://registry.npmjs.org/keygrip/-/keygrip-1.1.0.tgz 2522ms (cache miss)
+328 http fetch GET 200 https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz 2667ms (cache miss)
+329 http fetch GET 200 https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz 2666ms (cache miss)
+330 http fetch GET 200 https://registry.npmjs.org/statuses/-/statuses-2.0.1.tgz 2672ms (cache miss)
+331 http fetch GET 200 https://registry.npmjs.org/p-some/-/p-some-4.1.0.tgz 2651ms (cache miss)
+332 http fetch GET 200 https://registry.npmjs.org/methods/-/methods-1.1.2.tgz 2629ms (cache miss)
+333 http fetch GET 200 https://registry.npmjs.org/memory-pager/-/memory-pager-1.5.0.tgz 2628ms (cache miss)
+334 http fetch GET 200 https://registry.npmjs.org/lodash.isboolean/-/lodash.isboolean-3.0.3.tgz 2618ms (cache miss)
+335 http fetch GET 200 https://registry.npmjs.org/set-function-length/-/set-function-length-1.2.2.tgz 2742ms (cache miss)
+336 http fetch GET 200 https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-6.2.1.tgz 2708ms (cache miss)
+337 http fetch GET 200 https://registry.npmjs.org/type-fest/-/type-fest-0.3.1.tgz 2700ms (cache miss)
+338 http fetch GET 200 https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz 2707ms (cache miss)
+339 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 2695ms (cache miss)
+340 http fetch GET 200 https://registry.npmjs.org/koa-compress/-/koa-compress-5.1.1.tgz 2639ms (cache miss)
+341 http fetch GET 200 https://registry.npmjs.org/koa-convert/-/koa-convert-2.0.0.tgz 2643ms (cache miss)
+342 http fetch GET 200 https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz 2603ms (cache miss)
+343 http fetch GET 200 https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz 2702ms (cache miss)
+344 http fetch GET 200 https://registry.npmjs.org/http-errors/-/http-errors-1.6.3.tgz 2787ms (cache miss)
+345 http fetch GET 200 https://registry.npmjs.org/statuses/-/statuses-2.0.1.tgz 2706ms (cache miss)
+346 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 2750ms (cache miss)
+347 http fetch GET 200 https://registry.npmjs.org/lodash.isstring/-/lodash.isstring-4.0.1.tgz 2734ms (cache miss)
+348 http fetch GET 200 https://registry.npmjs.org/lodash.includes/-/lodash.includes-4.3.0.tgz 2727ms (cache miss)
+349 http fetch GET 200 https://registry.npmjs.org/lru-cache/-/lru-cache-6.0.0.tgz 2738ms (cache miss)
+350 http fetch GET 200 https://registry.npmjs.org/koa-static/-/koa-static-5.0.0.tgz 2726ms (cache miss)
+351 http fetch GET 200 https://registry.npmjs.org/koa-router/-/koa-router-12.0.1.tgz 2713ms (cache miss)
+352 http fetch GET 200 https://registry.npmjs.org/smart-buffer/-/smart-buffer-4.2.0.tgz 2878ms (cache miss)
+353 http fetch GET 200 https://registry.npmjs.org/lodash.once/-/lodash.once-4.1.1.tgz 2808ms (cache miss)
+354 http fetch GET 200 https://registry.npmjs.org/lodash.isinteger/-/lodash.isinteger-4.0.4.tgz 2802ms (cache miss)
+355 http fetch GET 200 https://registry.npmjs.org/http-errors/-/http-errors-1.8.1.tgz 2728ms (cache miss)
+356 http fetch GET 200 https://registry.npmjs.org/depd/-/depd-1.1.2.tgz 2930ms (cache miss)
+357 http fetch GET 200 https://registry.npmjs.org/koa-unless/-/koa-unless-1.0.7.tgz 2873ms (cache miss)
+358 http fetch GET 200 https://registry.npmjs.org/koa-compose/-/koa-compose-4.1.0.tgz 2841ms (cache miss)
+359 http fetch GET 200 https://registry.npmjs.org/koa-bodyparser/-/koa-bodyparser-4.4.1.tgz 2839ms (cache miss)
+360 http fetch GET 200 https://registry.npmjs.org/koa-is-json/-/koa-is-json-1.0.0.tgz 2850ms (cache miss)
+361 http fetch GET 200 https://registry.npmjs.org/koa-send/-/koa-send-5.0.1.tgz 2863ms (cache miss)
+362 http fetch GET 200 https://registry.npmjs.org/jsonwebtoken/-/jsonwebtoken-9.0.2.tgz 2816ms (cache miss)
+363 http fetch GET 200 https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz 2792ms (cache miss)
+364 http fetch GET 200 https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 2803ms (cache miss)
+365 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 2998ms (cache miss)
+366 http fetch GET 200 https://registry.npmjs.org/jws/-/jws-3.2.2.tgz 2885ms (cache miss)
+367 http fetch GET 200 https://registry.npmjs.org/jwa/-/jwa-1.4.1.tgz 2882ms (cache miss)
+368 http fetch GET 200 https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 2865ms (cache miss)
+369 http fetch GET 200 https://registry.npmjs.org/inflation/-/inflation-2.1.0.tgz 2865ms (cache miss)
+370 http fetch GET 200 https://registry.npmjs.org/http-assert/-/http-assert-1.5.0.tgz 2858ms (cache miss)
+371 http fetch GET 200 https://registry.npmjs.org/co-body/-/co-body-6.1.0.tgz 2812ms (cache miss)
+372 http fetch GET 200 https://registry.npmjs.org/clean-stack/-/clean-stack-2.2.0.tgz 2809ms (cache miss)
+373 http fetch GET 200 https://registry.npmjs.org/depd/-/depd-1.1.2.tgz 2912ms (cache miss)
+374 http fetch GET 200 https://registry.npmjs.org/is-generator-function/-/is-generator-function-1.0.10.tgz 2928ms (cache miss)
+375 http fetch GET 200 https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz 2923ms (cache miss)
+376 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 2916ms (cache miss)
+377 http fetch GET 200 https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.0.tgz 2904ms (cache miss)
+378 http fetch GET 200 https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz 2908ms (cache miss)
+379 http fetch GET 200 https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz 2877ms (cache miss)
+380 http fetch GET 200 https://registry.npmjs.org/cookies/-/cookies-0.9.1.tgz 2878ms (cache miss)
+381 http fetch GET 200 https://registry.npmjs.org/copy-to/-/copy-to-2.0.1.tgz 2881ms (cache miss)
+382 http fetch GET 200 https://registry.npmjs.org/aggregate-error/-/aggregate-error-3.1.0.tgz 2861ms (cache miss)
+383 http fetch GET 200 https://registry.npmjs.org/jsbn/-/jsbn-1.1.0.tgz 2983ms (cache miss)
+384 http fetch GET 200 https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.2.0.tgz 2981ms (cache miss)
+385 http fetch GET 200 https://registry.npmjs.org/has-proto/-/has-proto-1.0.3.tgz 2966ms (cache miss)
+386 http fetch GET 200 https://registry.npmjs.org/has-property-descriptors/-/has-property-descriptors-1.0.2.tgz 2967ms (cache miss)
+387 http fetch GET 200 https://registry.npmjs.org/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz 2945ms (cache miss)
+388 http fetch GET 200 https://registry.npmjs.org/encodeurl/-/encodeurl-1.0.2.tgz 2950ms (cache miss)
+389 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 2934ms (cache miss)
+390 http fetch GET 200 https://registry.npmjs.org/@types/webidl-conversions/-/webidl-conversions-7.0.3.tgz 2904ms (cache miss)
+391 http fetch GET 200 https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 3154ms (cache miss)
+392 http fetch GET 200 https://registry.npmjs.org/has-symbols/-/has-symbols-1.0.3.tgz 3006ms (cache miss)
+393 http fetch GET 200 https://registry.npmjs.org/gopd/-/gopd-1.0.1.tgz 3003ms (cache miss)
+394 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 3001ms (cache miss)
+395 http fetch GET 200 https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz 2981ms (cache miss)
+396 http fetch GET 200 https://registry.npmjs.org/espresso-iisojs/-/espresso-iisojs-1.0.8.tgz 2998ms (cache miss)
+397 http fetch GET 200 https://registry.npmjs.org/delegates/-/delegates-1.0.0.tgz 2980ms (cache miss)
+398 http fetch GET 200 https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz 2965ms (cache miss)
+399 http fetch GET 200 https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 2951ms (cache miss)
+400 http fetch GET 200 https://registry.npmjs.org/side-channel/-/side-channel-1.0.6.tgz 3195ms (cache miss)
+401 http fetch GET 200 https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.2.4.tgz 3032ms (cache miss)
+402 http fetch GET 200 https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz 3015ms (cache miss)
+403 http fetch GET 200 https://registry.npmjs.org/depd/-/depd-2.0.0.tgz 3010ms (cache miss)
+404 http fetch GET 200 https://registry.npmjs.org/deep-equal/-/deep-equal-1.0.1.tgz 3001ms (cache miss)
+405 http fetch GET 200 https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz 2985ms (cache miss)
+406 http fetch GET 200 https://registry.npmjs.org/compressible/-/compressible-2.0.18.tgz 2994ms (cache miss)
+407 http fetch GET 200 https://registry.npmjs.org/call-bind/-/call-bind-1.0.7.tgz 2990ms (cache miss)
+408 http fetch GET 200 https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 2978ms (cache miss)
+409 http fetch GET 200 https://registry.npmjs.org/@types/whatwg-url/-/whatwg-url-8.2.2.tgz 2978ms (cache miss)
+410 http fetch GET 200 https://registry.npmjs.org/@smithy/util-utf8/-/util-utf8-2.3.0.tgz 2968ms (cache miss)
+411 http fetch GET 200 https://registry.npmjs.org/@smithy/util-retry/-/util-retry-2.2.0.tgz 2964ms (cache miss)
+412 http fetch GET 200 https://registry.npmjs.org/parsimmon/-/parsimmon-1.18.1.tgz 3187ms (cache miss)
+413 http fetch GET 200 https://registry.npmjs.org/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz 3014ms (cache miss)
+414 http fetch GET 200 https://registry.npmjs.org/cache-content-type/-/cache-content-type-1.0.1.tgz 3017ms (cache miss)
+415 http fetch GET 200 https://registry.npmjs.org/@smithy/util-config-provider/-/util-config-provider-2.3.0.tgz 2981ms (cache miss)
+416 http fetch GET 200 https://registry.npmjs.org/@smithy/property-provider/-/property-provider-2.2.0.tgz 2962ms (cache miss)
+417 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 3214ms (cache miss)
+418 http fetch GET 200 https://registry.npmjs.org/co/-/co-4.6.0.tgz 3066ms (cache miss)
+419 http fetch GET 200 https://registry.npmjs.org/@smithy/util-buffer-from/-/util-buffer-from-2.2.0.tgz 3021ms (cache miss)
+420 http fetch GET 200 https://registry.npmjs.org/@smithy/util-body-length-node/-/util-body-length-node-2.3.0.tgz 3021ms (cache miss)
+421 http fetch GET 200 https://registry.npmjs.org/@smithy/util-body-length-browser/-/util-body-length-browser-2.2.0.tgz 3020ms (cache miss)
+422 http fetch GET 200 https://registry.npmjs.org/@smithy/util-base64/-/util-base64-2.3.0.tgz 3018ms (cache miss)
+423 http fetch GET 200 https://registry.npmjs.org/@smithy/middleware-stack/-/middleware-stack-2.2.0.tgz 2998ms (cache miss)
+424 http fetch GET 200 https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 3261ms (cache miss)
+425 http fetch GET 200 https://registry.npmjs.org/@smithy/util-hex-encoding/-/util-hex-encoding-2.2.0.tgz 3073ms (cache miss)
+426 http fetch GET 200 https://registry.npmjs.org/@smithy/hash-node/-/hash-node-2.2.0.tgz 3017ms (cache miss)
+427 http fetch GET 200 https://registry.npmjs.org/@smithy/fetch-http-handler/-/fetch-http-handler-2.5.0.tgz 3017ms (cache miss)
+428 http fetch GET 200 https://registry.npmjs.org/@smithy/querystring-builder/-/querystring-builder-2.2.0.tgz 3084ms (cache miss)
+429 http fetch GET 200 https://registry.npmjs.org/@smithy/querystring-parser/-/querystring-parser-2.2.0.tgz 3086ms (cache miss)
+430 http fetch GET 200 https://registry.npmjs.org/@smithy/is-array-buffer/-/is-array-buffer-2.2.0.tgz 3063ms (cache miss)
+431 http fetch GET 200 https://registry.npmjs.org/define-data-property/-/define-data-property-1.1.4.tgz 3185ms (cache miss)
+432 http fetch GET 200 https://registry.npmjs.org/@smithy/util-uri-escape/-/util-uri-escape-2.2.0.tgz 3148ms (cache miss)
+433 http fetch GET 200 https://registry.npmjs.org/@smithy/url-parser/-/url-parser-2.2.0.tgz 3123ms (cache miss)
+434 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 3243ms (cache miss)
+435 http fetch GET 200 https://registry.npmjs.org/buffer/-/buffer-5.7.1.tgz 3200ms (cache miss)
+436 http fetch GET 200 https://registry.npmjs.org/@smithy/node-config-provider/-/node-config-provider-2.3.0.tgz 3139ms (cache miss)
+437 http fetch GET 200 https://registry.npmjs.org/@smithy/credential-provider-imds/-/credential-provider-imds-2.3.0.tgz 3121ms (cache miss)
+438 http fetch GET 200 https://registry.npmjs.org/@smithy/middleware-content-length/-/middleware-content-length-2.2.0.tgz 3130ms (cache miss)
+439 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-2.6.2.tgz 3490ms (cache miss)
+440 http fetch GET 200 https://registry.npmjs.org/@smithy/util-middleware/-/util-middleware-2.2.0.tgz 3254ms (cache miss)
+441 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/util-utf8-browser/-/util-utf8-browser-3.259.0.tgz 3178ms (cache miss)
+442 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/util-user-agent-node/-/util-user-agent-node-3.535.0.tgz 3194ms (cache miss)
+443 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/region-config-resolver/-/region-config-resolver-3.535.0.tgz 3187ms (cache miss)
+444 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/middleware-recursion-detection/-/middleware-recursion-detection-3.535.0.tgz 3223ms (cache miss)
+445 http fetch GET 200 https://registry.npmjs.org/koa-jwt/-/koa-jwt-4.0.4.tgz 3488ms (cache miss)
+446 http fetch GET 200 https://registry.npmjs.org/@smithy/service-error-classification/-/service-error-classification-2.1.5.tgz 3323ms (cache miss)
+447 http fetch GET 200 https://registry.npmjs.org/@smithy/invalid-dependency/-/invalid-dependency-2.2.0.tgz 3309ms (cache miss)
+448 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/util-locate-window/-/util-locate-window-3.535.0.tgz 3285ms (cache miss)
+449 http fetch GET 200 https://registry.npmjs.org/@smithy/abort-controller/-/abort-controller-2.2.0.tgz 3415ms (cache miss)
+450 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/types/-/types-3.535.0.tgz 3404ms (cache miss)
+451 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/middleware-host-header/-/middleware-host-header-3.535.0.tgz 3397ms (cache miss)
+452 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-process/-/credential-provider-process-3.535.0.tgz 3386ms (cache miss)
+453 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/middleware-logger/-/middleware-logger-3.535.0.tgz 3401ms (cache miss)
+454 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-3.2.7.tgz 3742ms (cache miss)
+455 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/util-user-agent-browser/-/util-user-agent-browser-3.535.0.tgz 3523ms (cache miss)
+456 http fetch GET 200 https://registry.npmjs.org/@smithy/core/-/core-1.4.0.tgz 3544ms (cache miss)
+457 http fetch GET 200 https://registry.npmjs.org/@smithy/middleware-serde/-/middleware-serde-2.3.0.tgz 3605ms (cache miss)
+458 http fetch GET 200 https://registry.npmjs.org/@smithy/middleware-retry/-/middleware-retry-2.2.0.tgz 3609ms (cache miss)
+459 http fetch GET 200 https://registry.npmjs.org/koa/-/koa-2.15.3.tgz 3803ms (cache miss)
+460 http fetch GET 200 https://registry.npmjs.org/whatwg-url/-/whatwg-url-11.0.0.tgz 3993ms (cache miss)
+461 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-env/-/credential-provider-env-3.535.0.tgz 3616ms (cache miss)
+462 http fetch GET 200 https://registry.npmjs.org/@smithy/util-defaults-mode-node/-/util-defaults-mode-node-2.3.0.tgz 3781ms (cache miss)
+463 http fetch GET 200 https://registry.npmjs.org/@smithy/util-defaults-mode-browser/-/util-defaults-mode-browser-2.2.0.tgz 3778ms (cache miss)
+464 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/util-endpoints/-/util-endpoints-3.535.0.tgz 3701ms (cache miss)
+465 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 3679ms (cache miss)
+466 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 3659ms (cache miss)
+467 http fetch GET 200 https://registry.npmjs.org/@aws-crypto/supports-web-crypto/-/supports-web-crypto-3.0.0.tgz 3697ms (cache miss)
+468 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/middleware-user-agent/-/middleware-user-agent-3.535.0.tgz 3747ms (cache miss)
+469 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-sso/-/credential-provider-sso-3.535.0.tgz 3732ms (cache miss)
+470 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 3731ms (cache miss)
+471 http fetch GET 200 https://registry.npmjs.org/bowser/-/bowser-2.11.0.tgz 3890ms (cache miss)
+472 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-5.26.5.tgz 4157ms (cache miss)
+473 http fetch GET 200 https://registry.npmjs.org/@aws-crypto/ie11-detection/-/ie11-detection-3.0.0.tgz 3726ms (cache miss)
+474 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 3761ms (cache miss)
+475 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-ini/-/credential-provider-ini-3.535.0.tgz 3800ms (cache miss)
+476 http fetch GET 200 https://registry.npmjs.org/@aws-crypto/sha256-browser/-/sha256-browser-3.0.0.tgz 3768ms (cache miss)
+477 http fetch GET 200 https://registry.npmjs.org/tr46/-/tr46-3.0.0.tgz 4193ms (cache miss)
+478 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-http/-/credential-provider-http-3.535.0.tgz 3826ms (cache miss)
+479 http fetch GET 200 https://registry.npmjs.org/@smithy/util-stream/-/util-stream-2.2.0.tgz 3978ms (cache miss)
+480 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 3815ms (cache miss)
+481 http fetch GET 200 https://registry.npmjs.org/@aws-crypto/crc32/-/crc32-3.0.0.tgz 3823ms (cache miss)
+482 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 3822ms (cache miss)
+483 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.6.0.tgz 4261ms (cache miss)
+484 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-node/-/credential-provider-node-3.535.0.tgz 3914ms (cache miss)
+485 http fetch GET 200 https://registry.npmjs.org/fast-xml-parser/-/fast-xml-parser-4.2.5.tgz 4109ms (cache miss)
+486 http fetch GET 200 https://registry.npmjs.org/socks/-/socks-2.8.1.tgz 4311ms (cache miss)
+487 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-web-identity/-/credential-provider-web-identity-3.535.0.tgz 3995ms (cache miss)
+488 http fetch GET 200 https://registry.npmjs.org/@smithy/protocol-http/-/protocol-http-3.3.0.tgz 4110ms (cache miss)
+489 http fetch GET 200 https://registry.npmjs.org/@aws-crypto/util/-/util-3.0.0.tgz 4045ms (cache miss)
+490 http fetch GET 200 https://registry.npmjs.org/qs/-/qs-6.12.0.tgz 4397ms (cache miss)
+491 http fetch GET 200 https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.1.tgz 4371ms (cache miss)
+492 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/token-providers/-/token-providers-3.535.0.tgz 4174ms (cache miss)
+493 http fetch GET 200 https://registry.npmjs.org/@smithy/eventstream-codec/-/eventstream-codec-2.2.0.tgz 4216ms (cache miss)
+494 http fetch GET 200 https://registry.npmjs.org/@breejs/later/-/later-4.2.0.tgz 4234ms (cache miss)
+495 http fetch GET 200 https://registry.npmjs.org/@aws-crypto/sha256-js/-/sha256-js-3.0.0.tgz 4162ms (cache miss)
+496 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz 4410ms (cache miss)
+497 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-provider-cognito-identity/-/credential-provider-cognito-identity-3.535.0.tgz 4246ms (cache miss)
+498 http fetch GET 200 https://registry.npmjs.org/ip-address/-/ip-address-9.0.5.tgz 4474ms (cache miss)
+499 http fetch GET 200 https://registry.npmjs.org/@smithy/signature-v4/-/signature-v4-2.2.0.tgz 4389ms (cache miss)
+500 http fetch GET 200 https://registry.npmjs.org/seedrandom/-/seedrandom-3.0.5.tgz 4683ms (cache miss)
+501 http fetch GET 200 https://registry.npmjs.org/@smithy/shared-ini-file-loader/-/shared-ini-file-loader-2.4.0.tgz 4422ms (cache miss)
+502 http fetch GET 200 https://registry.npmjs.org/@mongodb-js/saslprep/-/saslprep-1.1.5.tgz 4430ms (cache miss)
+503 http fetch GET 200 https://registry.npmjs.org/uuid/-/uuid-8.3.2.tgz 4827ms (cache miss)
+504 http fetch GET 200 https://registry.npmjs.org/@smithy/node-http-handler/-/node-http-handler-2.5.0.tgz 4517ms (cache miss)
+505 http fetch GET 200 https://registry.npmjs.org/@smithy/middleware-endpoint/-/middleware-endpoint-2.5.0.tgz 4529ms (cache miss)
+506 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz 4824ms (cache miss)
+507 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/credential-providers/-/credential-providers-3.535.0.tgz 4509ms (cache miss)
+508 http fetch GET 200 https://registry.npmjs.org/@smithy/smithy-client/-/smithy-client-2.5.0.tgz 4801ms (cache miss)
+509 http fetch GET 200 https://registry.npmjs.org/@smithy/config-resolver/-/config-resolver-2.2.0.tgz 4824ms (cache miss)
+510 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/client-sso-oidc/-/client-sso-oidc-3.535.0.tgz 4807ms (cache miss)
+511 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/client-sso/-/client-sso-3.535.0.tgz 4823ms (cache miss)
+512 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/client-sts/-/client-sts-3.535.0.tgz 4931ms (cache miss)
+513 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-20.14.2.tgz 5137ms (cache miss)
+514 http fetch GET 200 https://registry.npmjs.org/@smithy/util-endpoints/-/util-endpoints-1.2.0.tgz 5135ms (cache miss)
+515 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/client-cognito-identity/-/client-cognito-identity-3.535.0.tgz 5072ms (cache miss)
+516 http fetch GET 200 https://registry.npmjs.org/@aws-sdk/core/-/core-3.535.0.tgz 5157ms (cache miss)
+517 http fetch GET 200 https://registry.npmjs.org/bson/-/bson-4.7.2.tgz 5306ms (cache miss)
+518 http fetch GET 200 https://registry.npmjs.org/@smithy/types/-/types-2.12.0.tgz 5258ms (cache miss)
+519 http fetch GET 200 https://registry.npmjs.org/mongodb/-/mongodb-4.17.2.tgz 5601ms (cache miss)
+520 silly ADD node_modules/genieacs
+521 silly ADD node_modules/genieacs/node_modules/ylru
+522 silly ADD node_modules/genieacs/node_modules/yallist
+523 silly ADD node_modules/genieacs/node_modules/whatwg-url
+524 silly ADD node_modules/genieacs/node_modules/webidl-conversions
+525 silly ADD node_modules/genieacs/node_modules/vary
+526 silly ADD node_modules/genieacs/node_modules/uuid
+527 silly ADD node_modules/genieacs/node_modules/unpipe
+528 silly ADD node_modules/genieacs/node_modules/undici-types
+529 silly ADD node_modules/genieacs/node_modules/type-is
+530 silly ADD node_modules/genieacs/node_modules/tsscmp
+531 silly ADD node_modules/genieacs/node_modules/tslib
+532 silly ADD node_modules/genieacs/node_modules/tr46
+533 silly ADD node_modules/genieacs/node_modules/toidentifier
+534 silly ADD node_modules/genieacs/node_modules/strnum
+535 silly ADD node_modules/genieacs/node_modules/statuses
+536 silly ADD node_modules/genieacs/node_modules/sprintf-js
+537 silly ADD node_modules/genieacs/node_modules/sparse-bitfield
+538 silly ADD node_modules/genieacs/node_modules/socks
+539 silly ADD node_modules/genieacs/node_modules/smart-buffer
+540 silly ADD node_modules/genieacs/node_modules/side-channel
+541 silly ADD node_modules/genieacs/node_modules/setprototypeof
+542 silly ADD node_modules/genieacs/node_modules/set-function-length
+543 silly ADD node_modules/genieacs/node_modules/semver
+544 silly ADD node_modules/genieacs/node_modules/seedrandom
+545 silly ADD node_modules/genieacs/node_modules/safer-buffer
+546 silly ADD node_modules/genieacs/node_modules/safe-buffer
+547 silly ADD node_modules/genieacs/node_modules/resolve-path
+548 silly ADD node_modules/genieacs/node_modules/resolve-path/node_modules/setprototypeof
+549 silly ADD node_modules/genieacs/node_modules/resolve-path/node_modules/inherits
+550 silly ADD node_modules/genieacs/node_modules/resolve-path/node_modules/http-errors
+551 silly ADD node_modules/genieacs/node_modules/resolve-path/node_modules/depd
+552 silly ADD node_modules/genieacs/node_modules/raw-body
+553 silly ADD node_modules/genieacs/node_modules/raw-body/node_modules/statuses
+554 silly ADD node_modules/genieacs/node_modules/raw-body/node_modules/iconv-lite
+555 silly ADD node_modules/genieacs/node_modules/raw-body/node_modules/http-errors
+556 silly ADD node_modules/genieacs/node_modules/qs
+557 silly ADD node_modules/genieacs/node_modules/punycode
+558 silly ADD node_modules/genieacs/node_modules/path-to-regexp
+559 silly ADD node_modules/genieacs/node_modules/path-is-absolute
+560 silly ADD node_modules/genieacs/node_modules/parsimmon
+561 silly ADD node_modules/genieacs/node_modules/parseurl
+562 silly ADD node_modules/genieacs/node_modules/p-some
+563 silly ADD node_modules/genieacs/node_modules/p-cancelable
+564 silly ADD node_modules/genieacs/node_modules/p-any
+565 silly ADD node_modules/genieacs/node_modules/p-any/node_modules/type-fest
+566 silly ADD node_modules/genieacs/node_modules/only
+567 silly ADD node_modules/genieacs/node_modules/on-finished
+568 silly ADD node_modules/genieacs/node_modules/object-inspect
+569 silly ADD node_modules/genieacs/node_modules/negotiator
+570 silly ADD node_modules/genieacs/node_modules/ms
+571 silly ADD node_modules/genieacs/node_modules/mongodb-connection-string-url
+572 silly ADD node_modules/genieacs/node_modules/mongodb
+573 silly ADD node_modules/genieacs/node_modules/mime-types
+574 silly ADD node_modules/genieacs/node_modules/mime-db
+575 silly ADD node_modules/genieacs/node_modules/methods
+576 silly ADD node_modules/genieacs/node_modules/memory-pager
+577 silly ADD node_modules/genieacs/node_modules/media-typer
+578 silly ADD node_modules/genieacs/node_modules/lru-cache
+579 silly ADD node_modules/genieacs/node_modules/lodash.once
+580 silly ADD node_modules/genieacs/node_modules/lodash.isstring
+581 silly ADD node_modules/genieacs/node_modules/lodash.isplainobject
+582 silly ADD node_modules/genieacs/node_modules/lodash.isnumber
+583 silly ADD node_modules/genieacs/node_modules/lodash.isinteger
+584 silly ADD node_modules/genieacs/node_modules/lodash.isboolean
+585 silly ADD node_modules/genieacs/node_modules/lodash.includes
+586 silly ADD node_modules/genieacs/node_modules/koa-unless
+587 silly ADD node_modules/genieacs/node_modules/koa-static
+588 silly ADD node_modules/genieacs/node_modules/koa-static/node_modules/debug
+589 silly ADD node_modules/genieacs/node_modules/koa-send
+590 silly ADD node_modules/genieacs/node_modules/koa-router
+591 silly ADD node_modules/genieacs/node_modules/koa-router/node_modules/statuses
+592 silly ADD node_modules/genieacs/node_modules/koa-router/node_modules/http-errors
+593 silly ADD node_modules/genieacs/node_modules/koa-jwt
+594 silly ADD node_modules/genieacs/node_modules/koa-is-json
+595 silly ADD node_modules/genieacs/node_modules/koa-convert
+596 silly ADD node_modules/genieacs/node_modules/koa-compress
+597 silly ADD node_modules/genieacs/node_modules/koa-compose
+598 silly ADD node_modules/genieacs/node_modules/koa-bodyparser
+599 silly ADD node_modules/genieacs/node_modules/koa
+600 silly ADD node_modules/genieacs/node_modules/keygrip
+601 silly ADD node_modules/genieacs/node_modules/jws
+602 silly ADD node_modules/genieacs/node_modules/jwa
+603 silly ADD node_modules/genieacs/node_modules/jsonwebtoken
+604 silly ADD node_modules/genieacs/node_modules/jsbn
+605 silly ADD node_modules/genieacs/node_modules/is-generator-function
+606 silly ADD node_modules/genieacs/node_modules/ipaddr.js
+607 silly ADD node_modules/genieacs/node_modules/ip-address
+608 silly ADD node_modules/genieacs/node_modules/inherits
+609 silly ADD node_modules/genieacs/node_modules/inflation
+610 silly ADD node_modules/genieacs/node_modules/indent-string
+611 silly ADD node_modules/genieacs/node_modules/ieee754
+612 silly ADD node_modules/genieacs/node_modules/iconv-lite
+613 silly ADD node_modules/genieacs/node_modules/http-errors
+614 silly ADD node_modules/genieacs/node_modules/http-errors/node_modules/depd
+615 silly ADD node_modules/genieacs/node_modules/http-assert
+616 silly ADD node_modules/genieacs/node_modules/hasown
+617 silly ADD node_modules/genieacs/node_modules/has-tostringtag
+618 silly ADD node_modules/genieacs/node_modules/has-symbols
+619 silly ADD node_modules/genieacs/node_modules/has-proto
+620 silly ADD node_modules/genieacs/node_modules/has-property-descriptors
+621 silly ADD node_modules/genieacs/node_modules/gopd
+622 silly ADD node_modules/genieacs/node_modules/get-intrinsic
+623 silly ADD node_modules/genieacs/node_modules/function-bind
+624 silly ADD node_modules/genieacs/node_modules/fresh
+625 silly ADD node_modules/genieacs/node_modules/fast-xml-parser
+626 silly ADD node_modules/genieacs/node_modules/espresso-iisojs
+627 silly ADD node_modules/genieacs/node_modules/escape-html
+628 silly ADD node_modules/genieacs/node_modules/es-errors
+629 silly ADD node_modules/genieacs/node_modules/es-define-property
+630 silly ADD node_modules/genieacs/node_modules/encodeurl
+631 silly ADD node_modules/genieacs/node_modules/ee-first
+632 silly ADD node_modules/genieacs/node_modules/ecdsa-sig-formatter
+633 silly ADD node_modules/genieacs/node_modules/destroy
+634 silly ADD node_modules/genieacs/node_modules/depd
+635 silly ADD node_modules/genieacs/node_modules/delegates
+636 silly ADD node_modules/genieacs/node_modules/define-data-property
+637 silly ADD node_modules/genieacs/node_modules/deep-equal
+638 silly ADD node_modules/genieacs/node_modules/debug
+639 silly ADD node_modules/genieacs/node_modules/copy-to
+640 silly ADD node_modules/genieacs/node_modules/cookies
+641 silly ADD node_modules/genieacs/node_modules/content-type
+642 silly ADD node_modules/genieacs/node_modules/content-disposition
+643 silly ADD node_modules/genieacs/node_modules/compressible
+644 silly ADD node_modules/genieacs/node_modules/co-body
+645 silly ADD node_modules/genieacs/node_modules/co
+646 silly ADD node_modules/genieacs/node_modules/clean-stack
+647 silly ADD node_modules/genieacs/node_modules/call-bind
+648 silly ADD node_modules/genieacs/node_modules/cache-content-type
+649 silly ADD node_modules/genieacs/node_modules/bytes
+650 silly ADD node_modules/genieacs/node_modules/buffer-equal-constant-time
+651 silly ADD node_modules/genieacs/node_modules/buffer
+652 silly ADD node_modules/genieacs/node_modules/bson
+653 silly ADD node_modules/genieacs/node_modules/bowser
+654 silly ADD node_modules/genieacs/node_modules/base64-js
+655 silly ADD node_modules/genieacs/node_modules/aggregate-error
+656 silly ADD node_modules/genieacs/node_modules/accepts
+657 silly ADD node_modules/genieacs/node_modules/@types/whatwg-url
+658 silly ADD node_modules/genieacs/node_modules/@types/webidl-conversions
+659 silly ADD node_modules/genieacs/node_modules/@types/node
+660 silly ADD node_modules/genieacs/node_modules/@smithy/util-utf8
+661 silly ADD node_modules/genieacs/node_modules/@smithy/util-uri-escape
+662 silly ADD node_modules/genieacs/node_modules/@smithy/util-stream
+663 silly ADD node_modules/genieacs/node_modules/@smithy/util-retry
+664 silly ADD node_modules/genieacs/node_modules/@smithy/util-middleware
+665 silly ADD node_modules/genieacs/node_modules/@smithy/util-hex-encoding
+666 silly ADD node_modules/genieacs/node_modules/@smithy/util-endpoints
+667 silly ADD node_modules/genieacs/node_modules/@smithy/util-defaults-mode-node
+668 silly ADD node_modules/genieacs/node_modules/@smithy/util-defaults-mode-browser
+669 silly ADD node_modules/genieacs/node_modules/@smithy/util-config-provider
+670 silly ADD node_modules/genieacs/node_modules/@smithy/util-buffer-from
+671 silly ADD node_modules/genieacs/node_modules/@smithy/util-body-length-node
+672 silly ADD node_modules/genieacs/node_modules/@smithy/util-body-length-browser
+673 silly ADD node_modules/genieacs/node_modules/@smithy/util-base64
+674 silly ADD node_modules/genieacs/node_modules/@smithy/url-parser
+675 silly ADD node_modules/genieacs/node_modules/@smithy/types
+676 silly ADD node_modules/genieacs/node_modules/@smithy/smithy-client
+677 silly ADD node_modules/genieacs/node_modules/@smithy/signature-v4
+678 silly ADD node_modules/genieacs/node_modules/@smithy/shared-ini-file-loader
+679 silly ADD node_modules/genieacs/node_modules/@smithy/service-error-classification
+680 silly ADD node_modules/genieacs/node_modules/@smithy/querystring-parser
+681 silly ADD node_modules/genieacs/node_modules/@smithy/querystring-builder
+682 silly ADD node_modules/genieacs/node_modules/@smithy/protocol-http
+683 silly ADD node_modules/genieacs/node_modules/@smithy/property-provider
+684 silly ADD node_modules/genieacs/node_modules/@smithy/node-http-handler
+685 silly ADD node_modules/genieacs/node_modules/@smithy/node-config-provider
+686 silly ADD node_modules/genieacs/node_modules/@smithy/middleware-stack
+687 silly ADD node_modules/genieacs/node_modules/@smithy/middleware-serde
+688 silly ADD node_modules/genieacs/node_modules/@smithy/middleware-retry
+689 silly ADD node_modules/genieacs/node_modules/@smithy/middleware-endpoint
+690 silly ADD node_modules/genieacs/node_modules/@smithy/middleware-content-length
+691 silly ADD node_modules/genieacs/node_modules/@smithy/is-array-buffer
+692 silly ADD node_modules/genieacs/node_modules/@smithy/invalid-dependency
+693 silly ADD node_modules/genieacs/node_modules/@smithy/hash-node
+694 silly ADD node_modules/genieacs/node_modules/@smithy/fetch-http-handler
+695 silly ADD node_modules/genieacs/node_modules/@smithy/eventstream-codec
+696 silly ADD node_modules/genieacs/node_modules/@smithy/credential-provider-imds
+697 silly ADD node_modules/genieacs/node_modules/@smithy/core
+698 silly ADD node_modules/genieacs/node_modules/@smithy/config-resolver
+699 silly ADD node_modules/genieacs/node_modules/@smithy/abort-controller
+700 silly ADD node_modules/genieacs/node_modules/@mongodb-js/saslprep
+701 silly ADD node_modules/genieacs/node_modules/@breejs/later
+702 silly ADD node_modules/genieacs/node_modules/@aws-sdk/util-utf8-browser
+703 silly ADD node_modules/genieacs/node_modules/@aws-sdk/util-user-agent-node
+704 silly ADD node_modules/genieacs/node_modules/@aws-sdk/util-user-agent-browser
+705 silly ADD node_modules/genieacs/node_modules/@aws-sdk/util-locate-window
+706 silly ADD node_modules/genieacs/node_modules/@aws-sdk/util-endpoints
+707 silly ADD node_modules/genieacs/node_modules/@aws-sdk/types
+708 silly ADD node_modules/genieacs/node_modules/@aws-sdk/token-providers
+709 silly ADD node_modules/genieacs/node_modules/@aws-sdk/region-config-resolver
+710 silly ADD node_modules/genieacs/node_modules/@aws-sdk/middleware-user-agent
+711 silly ADD node_modules/genieacs/node_modules/@aws-sdk/middleware-recursion-detection
+712 silly ADD node_modules/genieacs/node_modules/@aws-sdk/middleware-logger
+713 silly ADD node_modules/genieacs/node_modules/@aws-sdk/middleware-host-header
+714 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-providers
+715 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-web-identity
+716 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-sso
+717 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-process
+718 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-node
+719 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-ini
+720 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-http
+721 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-env
+722 silly ADD node_modules/genieacs/node_modules/@aws-sdk/credential-provider-cognito-identity
+723 silly ADD node_modules/genieacs/node_modules/@aws-sdk/core
+724 silly ADD node_modules/genieacs/node_modules/@aws-sdk/client-sts
+725 silly ADD node_modules/genieacs/node_modules/@aws-sdk/client-sso-oidc
+726 silly ADD node_modules/genieacs/node_modules/@aws-sdk/client-sso
+727 silly ADD node_modules/genieacs/node_modules/@aws-sdk/client-cognito-identity
+728 silly ADD node_modules/genieacs/node_modules/@aws-crypto/util
+729 silly ADD node_modules/genieacs/node_modules/@aws-crypto/util/node_modules/tslib
+730 silly ADD node_modules/genieacs/node_modules/@aws-crypto/supports-web-crypto
+731 silly ADD node_modules/genieacs/node_modules/@aws-crypto/supports-web-crypto/node_modules/tslib
+732 silly ADD node_modules/genieacs/node_modules/@aws-crypto/sha256-js
+733 silly ADD node_modules/genieacs/node_modules/@aws-crypto/sha256-js/node_modules/tslib
+734 silly ADD node_modules/genieacs/node_modules/@aws-crypto/sha256-browser
+735 silly ADD node_modules/genieacs/node_modules/@aws-crypto/sha256-browser/node_modules/tslib
+736 silly ADD node_modules/genieacs/node_modules/@aws-crypto/ie11-detection
+737 silly ADD node_modules/genieacs/node_modules/@aws-crypto/ie11-detection/node_modules/tslib
+738 silly ADD node_modules/genieacs/node_modules/@aws-crypto/crc32
+739 silly ADD node_modules/genieacs/node_modules/@aws-crypto/crc32/node_modules/tslib
+740 verbose cwd /root
+741 verbose os Linux 6.8.0-79-generic
+742 verbose node v18.20.8
+743 verbose npm  v10.8.2
+744 notice
+744 notice New [31mmajor[39m version of npm available! [31m10.8.2[39m -> [34m11.6.0[39m
+744 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.6.0[39m
+744 notice To update run: [4mnpm install -g npm@11.6.0[24m
+744 notice  { force: true, [Symbol(proc-log.meta)]: true }
+745 verbose exit 0
+746 info ok
